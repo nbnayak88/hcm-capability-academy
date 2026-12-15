@@ -1,0 +1,1800 @@
+[
+  {
+    "country": "Argentina",
+    "slug": "Argentina",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "cfd0a5e72a4f9be0f1d3c7d59e4c9a435779416e44400809039edc9a90d15761",
+    "formats": {
+      "docs": {
+        "id": "1CnXWCKeJWgKVC8Pj4WLx9bE6mERbVbD2xtVBJe9C4mQ",
+        "url": "https://docs.google.com/document/d/1CnXWCKeJWgKVC8Pj4WLx9bE6mERbVbD2xtVBJe9C4mQ/edit?usp=drivesdk"
+      },
+      "sheets": {
+        "id": "1_DoIR5b8wIBl1Jb747vqQI7cKVXUtNPofz8FR_CB1oM",
+        "url": "https://docs.google.com/spreadsheets/d/1_DoIR5b8wIBl1Jb747vqQI7cKVXUtNPofz8FR_CB1oM/edit?usp=drivesdk"
+      },
+      "slides": {
+        "id": "1ad0VVdMRFWBcX8GWexlIQllsSropdIQXpjzTEiq9Nag",
+        "url": "https://docs.google.com/presentation/d/1ad0VVdMRFWBcX8GWexlIQllsSropdIQXpjzTEiq9Nag/edit?usp=drivesdk"
+      },
+      "notion": {
+        "id": "40fce6de6089810eb2ddc39b1d81e590",
+        "url": "https://app.notion.com/p/40fce6de6089810eb2ddc39b1d81e590"
+      }
+    },
+    "slide_count": 273,
+    "excel_filename": "Argentina_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "65ed17ae6faebb5923d7d3b7fc547f65dbf51f29ff11597d35ee42090d939be9",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Argentina.html"
+  },
+  {
+    "country": "Australia",
+    "slug": "Australia",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "25ca6ef9c64a22a5b27c0286e1f41e6cd22c950823dbdbdcdfaf30263b936dc3",
+    "formats": {
+      "docs": {
+        "id": "1NY0tWfqnDolkfCOyaiPBBzI8P321CGApSI3Htx-l72U",
+        "url": "https://docs.google.com/document/d/1NY0tWfqnDolkfCOyaiPBBzI8P321CGApSI3Htx-l72U"
+      },
+      "sheets": {
+        "id": "1bdyZ5bPZyQD_30KGNQMS5ONh07rAv5gmi2xJYnqC6NE",
+        "url": "https://docs.google.com/spreadsheets/d/1bdyZ5bPZyQD_30KGNQMS5ONh07rAv5gmi2xJYnqC6NE"
+      },
+      "slides": {
+        "id": "1ZVhVdMHezDr8mhHXmFSJ5VeIWPoALOuS-YFeCMmebZc",
+        "url": "https://docs.google.com/presentation/d/1ZVhVdMHezDr8mhHXmFSJ5VeIWPoALOuS-YFeCMmebZc"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81aa-baf1-ec54107abf6c",
+        "url": "https://app.notion.com/p/40fce6de608981aabaf1ec54107abf6c?pvs=204"
+      }
+    },
+    "slide_count": 272,
+    "excel_filename": "Australia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "33c12dbc5aa6d267557c1c45c70196c549a610f40c2646462d24511601ad4b58",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Australia.html"
+  },
+  {
+    "country": "Austria",
+    "slug": "Austria",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "5cd8b752195c62f3631a54d5dad1b6799861c4040daad7b48c38211cad6a71dd",
+    "formats": {
+      "docs": {
+        "id": "1FW9WyCXig_xhk91yyoit1xLx4kWco1fugkIH1dW8nt0",
+        "url": "https://docs.google.com/document/d/1FW9WyCXig_xhk91yyoit1xLx4kWco1fugkIH1dW8nt0"
+      },
+      "sheets": {
+        "id": "1IUFSBpeE1l9MCF_V52xazANoD3TDIJiihDgW8NX4Zi8",
+        "url": "https://docs.google.com/spreadsheets/d/1IUFSBpeE1l9MCF_V52xazANoD3TDIJiihDgW8NX4Zi8"
+      },
+      "slides": {
+        "id": "1CCIvhkw9UrbYktfncpClUxtF6wyj-6Y4p0A04viXx2o",
+        "url": "https://docs.google.com/presentation/d/1CCIvhkw9UrbYktfncpClUxtF6wyj-6Y4p0A04viXx2o"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81a8-9864-c63c0c99cbb7",
+        "url": "https://app.notion.com/p/40fce6de608981a89864c63c0c99cbb7?pvs=204"
+      }
+    },
+    "slide_count": 235,
+    "excel_filename": "Austria_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "836fe120deebfa20fd399a9e7f8902d620b36b5ef536aa25955edafa6143e6fa",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Austria.html"
+  },
+  {
+    "country": "Bahrain",
+    "slug": "Bahrain",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "af75655440cc6d054f9b61b04d4056f5250e9520fe5a37d299ecefedf796f874",
+    "formats": {
+      "docs": {
+        "id": "1haJEgJKxBaa2UZTPA2HaQ3D1UrIkX6ib6catNWhPZ_I",
+        "url": "https://docs.google.com/document/d/1haJEgJKxBaa2UZTPA2HaQ3D1UrIkX6ib6catNWhPZ_I"
+      },
+      "sheets": {
+        "id": "1cYHmlWQ4vZTFzo9_TJTrNJ3UbKr9bRaREru4TXhE1ho",
+        "url": "https://docs.google.com/spreadsheets/d/1cYHmlWQ4vZTFzo9_TJTrNJ3UbKr9bRaREru4TXhE1ho"
+      },
+      "slides": {
+        "id": "1u-gRjTmmxy46peTfjUryUiodtisL8GsLu0xe45m99Ns",
+        "url": "https://docs.google.com/presentation/d/1u-gRjTmmxy46peTfjUryUiodtisL8GsLu0xe45m99Ns"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8106-9d4e-e9bc80a6f43c",
+        "url": "https://app.notion.com/p/40fce6de608981069d4ee9bc80a6f43c?pvs=204"
+      }
+    },
+    "slide_count": 274,
+    "excel_filename": "Bahrain_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "df7ed23619132688e8dfe70af644666fc356254a08cb06d95db08acebb941730",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Bahrain.html"
+  },
+  {
+    "country": "Belgium",
+    "slug": "Belgium",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "6aace088504c2fce204d13419d305eef8db1903447e2751a3c3f142019c88706",
+    "formats": {
+      "docs": {
+        "id": "1hmjY6fw3taT1YO54NkXgqkuMtgRqDCix6cS4Zl7pdqk",
+        "url": "https://docs.google.com/document/d/1hmjY6fw3taT1YO54NkXgqkuMtgRqDCix6cS4Zl7pdqk"
+      },
+      "sheets": {
+        "id": "1KP_H3_kGHWNqeNb1_Sqp7Wio1XQ1-Cy1sPiJh_2MV6Y",
+        "url": "https://docs.google.com/spreadsheets/d/1KP_H3_kGHWNqeNb1_Sqp7Wio1XQ1-Cy1sPiJh_2MV6Y"
+      },
+      "slides": {
+        "id": "1vqLPBdCaYAgEg5cJAK7ybZcmWWUW4q1S2OhVT29V-gE",
+        "url": "https://docs.google.com/presentation/d/1vqLPBdCaYAgEg5cJAK7ybZcmWWUW4q1S2OhVT29V-gE"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8153-9bb7-d9868d586bb8",
+        "url": "https://app.notion.com/p/40fce6de608981539bb7d9868d586bb8?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Belgium_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "5676f4884f2ac544bddc0b89fb6fce2cedc9a1656a840f3569af4da983cc2e2b",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Belgium.html"
+  },
+  {
+    "country": "Bolivia",
+    "slug": "Bolivia",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "ffdbb1431ab7aadd4b0d622ef81bf4306326f66f03a256c409ee385099a461e4",
+    "formats": {
+      "docs": {
+        "id": "18HzmNOngcxSvFsFYYA9qXup-2l-ZyYlHdPHeTEmEZIQ",
+        "url": "https://docs.google.com/document/d/18HzmNOngcxSvFsFYYA9qXup-2l-ZyYlHdPHeTEmEZIQ"
+      },
+      "sheets": {
+        "id": "1yi0f7DnTEqwoBE1ZYAzitHb_gZA3r0hYrxsGYwgsvrQ",
+        "url": "https://docs.google.com/spreadsheets/d/1yi0f7DnTEqwoBE1ZYAzitHb_gZA3r0hYrxsGYwgsvrQ"
+      },
+      "slides": {
+        "id": "1GQ_vFZjjNBzrqG2B9zOU-7GzydYESUzUvBTXchiGeJw",
+        "url": "https://docs.google.com/presentation/d/1GQ_vFZjjNBzrqG2B9zOU-7GzydYESUzUvBTXchiGeJw"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8196-9e3e-f3f800e6124f",
+        "url": "https://app.notion.com/p/40fce6de608981969e3ef3f800e6124f?pvs=204"
+      }
+    },
+    "slide_count": 268,
+    "excel_filename": "Bolivia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "9d7da01aefef250930e021114e7444daedae20bd8a2955a062e07f438568dec5",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Bolivia.html"
+  },
+  {
+    "country": "Brazil",
+    "slug": "Brazil",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "fef5dd776eff96d801952d68f8a58330718fbae7cd77237897fa55ae8c417299",
+    "formats": {
+      "docs": {
+        "id": "1TFpLINWj7YyFCuZzi7AiIG3_tgwPBu4dNNctFHu5j-I",
+        "url": "https://docs.google.com/document/d/1TFpLINWj7YyFCuZzi7AiIG3_tgwPBu4dNNctFHu5j-I"
+      },
+      "sheets": {
+        "id": "1NAHGPBHINbzMjtIK4l2SB_aV7muDSU2PVZelnh_VoEA",
+        "url": "https://docs.google.com/spreadsheets/d/1NAHGPBHINbzMjtIK4l2SB_aV7muDSU2PVZelnh_VoEA"
+      },
+      "slides": {
+        "id": "1W1XOS1RYmxXQRQGDRTC5iI5iZyMq0GMJI7LFjfPGvVs",
+        "url": "https://docs.google.com/presentation/d/1W1XOS1RYmxXQRQGDRTC5iI5iZyMq0GMJI7LFjfPGvVs"
+      },
+      "notion": {
+        "id": "40fce6de-6089-811c-b5b9-c48defc9e218",
+        "url": "https://app.notion.com/p/40fce6de6089811cb5b9c48defc9e218?pvs=204"
+      }
+    },
+    "slide_count": 269,
+    "excel_filename": "Brazil_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "4779ab7a9b3c32b38623ad6a56cdd5e04f5a88deae735b8909ec013737a8c417",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Brazil.html"
+  },
+  {
+    "country": "Bulgaria",
+    "slug": "Bulgaria",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "e385b18b30f8bb3f5de107abed499d01b6464ba125d93333516e0e3b09b3e17a",
+    "formats": {
+      "docs": {
+        "id": "1ZFxaXN2SR6bpNwBLLWjF-rBkgGZyMolvu87ddFz6NMk",
+        "url": "https://docs.google.com/document/d/1ZFxaXN2SR6bpNwBLLWjF-rBkgGZyMolvu87ddFz6NMk"
+      },
+      "sheets": {
+        "id": "1GEaLYzieV5NXPRtlKrlg_PMyzDW7xKN2qxebb5GO7-Q",
+        "url": "https://docs.google.com/spreadsheets/d/1GEaLYzieV5NXPRtlKrlg_PMyzDW7xKN2qxebb5GO7-Q"
+      },
+      "slides": {
+        "id": "1nfrA47D9RXiGKEuqk9w_eOQFdAqQK2hRan-8s_gItW0",
+        "url": "https://docs.google.com/presentation/d/1nfrA47D9RXiGKEuqk9w_eOQFdAqQK2hRan-8s_gItW0"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8146-b8c4-e39b4021a3f2",
+        "url": "https://app.notion.com/p/40fce6de60898146b8c4e39b4021a3f2?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Bulgaria_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "26d0885363f6843458e8f2aba962ed1b86e5bb8207b89838829e3c05ebea1c9e",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Bulgaria.html"
+  },
+  {
+    "country": "Canada",
+    "slug": "Canada",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "208d631d3ebf2eb413a95fbcfcacc082818ca3ce9ef30faac3d79d9c4654a86b",
+    "formats": {
+      "docs": {
+        "id": "1l4mAwiTjKYnlATTXjj4BYg6qSSPMO4CG5kh_v3bv_nA",
+        "url": "https://docs.google.com/document/d/1l4mAwiTjKYnlATTXjj4BYg6qSSPMO4CG5kh_v3bv_nA"
+      },
+      "sheets": {
+        "id": "1PCF0O8s_TXgx0ESr6ja9mmylGAh8-VKTCYLfwI8gAQM",
+        "url": "https://docs.google.com/spreadsheets/d/1PCF0O8s_TXgx0ESr6ja9mmylGAh8-VKTCYLfwI8gAQM"
+      },
+      "slides": {
+        "id": "1nYQ5yApMibdDgvvlvks05ck73PZjfIn3TzDGJe6UJOs",
+        "url": "https://docs.google.com/presentation/d/1nYQ5yApMibdDgvvlvks05ck73PZjfIn3TzDGJe6UJOs"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81ff-bc24-f564e647ae7d",
+        "url": "https://app.notion.com/p/40fce6de608981ffbc24f564e647ae7d?pvs=204"
+      }
+    },
+    "slide_count": 272,
+    "excel_filename": "Canada_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "ef3e35bee3371347a1d6a16abf3b71d3b64c67463d6c557d1049f350d9c2ad30",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Canada.html"
+  },
+  {
+    "country": "Chile",
+    "slug": "Chile",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "333d0116bc32d74cae4409aa4d3328ce0cbb5ff67e66e79b29d4011781ee61a3",
+    "formats": {
+      "docs": {
+        "id": "19_pbBhp-225lGMtfmVReVwJL4d5xfhljbX0aBMssDmo",
+        "url": "https://docs.google.com/document/d/19_pbBhp-225lGMtfmVReVwJL4d5xfhljbX0aBMssDmo"
+      },
+      "sheets": {
+        "id": "1hwlwlkOSyejWW1vWbmtl_8n5hFE0LfI5-n5EMQbRVPQ",
+        "url": "https://docs.google.com/spreadsheets/d/1hwlwlkOSyejWW1vWbmtl_8n5hFE0LfI5-n5EMQbRVPQ"
+      },
+      "slides": {
+        "id": "1gRp1bloc2YlRGeoPpCj3fEjfj9TDNI6AGS91y_W-tdo",
+        "url": "https://docs.google.com/presentation/d/1gRp1bloc2YlRGeoPpCj3fEjfj9TDNI6AGS91y_W-tdo"
+      },
+      "notion": {
+        "id": "40fce6de-6089-815c-9381-c6f9096d33b8",
+        "url": "https://app.notion.com/p/40fce6de6089815c9381c6f9096d33b8?pvs=204"
+      }
+    },
+    "slide_count": 273,
+    "excel_filename": "Chile_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "cc6d9dafb8a6f1f2cf1caf7dc134084d8da408cbd2ad2967b2b0e8d28ab962d2",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Chile.html"
+  },
+  {
+    "country": "China",
+    "slug": "China",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "ca1d4171528a18df407562829ff68c81a53be9d6e2d1382042a29c9ee361281c",
+    "formats": {
+      "docs": {
+        "id": "1WLK_nUsv9_PP2R-wxSnj6C4m9lp5JUKDMeVPrb05OVE",
+        "url": "https://docs.google.com/document/d/1WLK_nUsv9_PP2R-wxSnj6C4m9lp5JUKDMeVPrb05OVE"
+      },
+      "sheets": {
+        "id": "1ROEW53jT8JDtPxIc7fns7JrxMUUKQgB1Q7Imiwl4fFE",
+        "url": "https://docs.google.com/spreadsheets/d/1ROEW53jT8JDtPxIc7fns7JrxMUUKQgB1Q7Imiwl4fFE"
+      },
+      "slides": {
+        "id": "1u7eGZhJz7c8g0lRlYnb_ztJtZslMRrFd10mo85fFII4",
+        "url": "https://docs.google.com/presentation/d/1u7eGZhJz7c8g0lRlYnb_ztJtZslMRrFd10mo85fFII4"
+      },
+      "notion": {
+        "id": "40fce6de-6089-819b-8f68-e1b1b8ebb125",
+        "url": "https://app.notion.com/p/40fce6de6089819b8f68e1b1b8ebb125?pvs=204"
+      }
+    },
+    "slide_count": 272,
+    "excel_filename": "China_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "f680e1964185efdbd6b5dd96b22955ca24bc2b65862642fe193ae326e7d7e48a",
+    "live_html_url": "https://nbnayak88.github.io/payroll/China.html"
+  },
+  {
+    "country": "Colombia",
+    "slug": "Colombia",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "defb0dece3e60eabfc3278ade26588a098a3a2f900386be249e3d73a37c71807",
+    "formats": {
+      "docs": {
+        "id": "1Ym85B-Xs9OEzaXBJZ6fMiqlysqYSJ57MhX22ZDFnPUQ",
+        "url": "https://docs.google.com/document/d/1Ym85B-Xs9OEzaXBJZ6fMiqlysqYSJ57MhX22ZDFnPUQ"
+      },
+      "sheets": {
+        "id": "18Oky08pVm7fHtoYMbh_np2PxjDJozWByUEYpoJv3328",
+        "url": "https://docs.google.com/spreadsheets/d/18Oky08pVm7fHtoYMbh_np2PxjDJozWByUEYpoJv3328"
+      },
+      "slides": {
+        "id": "1bZ7UUrRw-5H0XtQ6Gcbs0CUN-obTbmkqPnQDJbst9lE",
+        "url": "https://docs.google.com/presentation/d/1bZ7UUrRw-5H0XtQ6Gcbs0CUN-obTbmkqPnQDJbst9lE"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81f7-ba0c-d98809c0263a",
+        "url": "https://app.notion.com/p/40fce6de608981f7ba0cd98809c0263a?pvs=204"
+      }
+    },
+    "slide_count": 270,
+    "excel_filename": "Colombia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "0bb0311313790ed9882db450d91bdd692ed8f57c898df2f0d44b71061b13eea6",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Colombia.html"
+  },
+  {
+    "country": "Croatia",
+    "slug": "Croatia",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "cfe825c0d5916ba893b822eb7263c34965f1f86f9ecbf841d51dc8093c048a18",
+    "formats": {
+      "docs": {
+        "id": "1d9E4_mnwSUeA2Kk5g557EqSoVo0Y5pfQEXHGxkSMnKc",
+        "url": "https://docs.google.com/document/d/1d9E4_mnwSUeA2Kk5g557EqSoVo0Y5pfQEXHGxkSMnKc"
+      },
+      "sheets": {
+        "id": "1T1IIo0epi4TuSWMwoBFbvYo_9rNsm3pjvbMm3HQOuK0",
+        "url": "https://docs.google.com/spreadsheets/d/1T1IIo0epi4TuSWMwoBFbvYo_9rNsm3pjvbMm3HQOuK0"
+      },
+      "slides": {
+        "id": "1PvBHvD8vfrXHRoW_F4u4J68hvr6PqOUXkkrqgabf6Ik",
+        "url": "https://docs.google.com/presentation/d/1PvBHvD8vfrXHRoW_F4u4J68hvr6PqOUXkkrqgabf6Ik"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81a3-b60d-c48420cd82f2",
+        "url": "https://app.notion.com/p/40fce6de608981a3b60dc48420cd82f2?pvs=204"
+      }
+    },
+    "slide_count": 234,
+    "excel_filename": "Croatia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "e312acf58c3e490e3faa6dcc3bc12370a75351f5da5b87d4052337fc059f4fd5",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Croatia.html"
+  },
+  {
+    "country": "Czech Republic",
+    "slug": "Czech_Republic",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "6304734bcc1a01bcb89d0b209f39a2be124e4d35bdd19e13690aecc9d63506ad",
+    "formats": {
+      "docs": {
+        "id": "1aZczA9hrF_dg5oX_jf8qYeiep6XkxwQ884ex94OSYtY",
+        "url": "https://docs.google.com/document/d/1aZczA9hrF_dg5oX_jf8qYeiep6XkxwQ884ex94OSYtY"
+      },
+      "sheets": {
+        "id": "1uPX2iLEgfOVSZEqpMUe-yv7vx-ve20XrAfH1X0z0FBU",
+        "url": "https://docs.google.com/spreadsheets/d/1uPX2iLEgfOVSZEqpMUe-yv7vx-ve20XrAfH1X0z0FBU"
+      },
+      "slides": {
+        "id": "1bGfgaA8D4KQecZkVgx_WjQV8oTHrzNc-mrmMkETwbwg",
+        "url": "https://docs.google.com/presentation/d/1bGfgaA8D4KQecZkVgx_WjQV8oTHrzNc-mrmMkETwbwg"
+      },
+      "notion": {
+        "id": "40fce6de-6089-814d-98c0-e0526f2a32fb",
+        "url": "https://app.notion.com/p/40fce6de6089814d98c0e0526f2a32fb?pvs=204"
+      }
+    },
+    "slide_count": 237,
+    "excel_filename": "Czech_Republic_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "a675b6307e86a14d0e37f3d9f592d7e18b3233c69ff0371a72729b8b3de4f0c6",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Czech_Republic.html"
+  },
+  {
+    "country": "Denmark",
+    "slug": "Denmark",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "4bc4284c3bc77eceff7137b686f918708af3df87ec79b2460c9a500b7433e715",
+    "formats": {
+      "docs": {
+        "id": "1xs2Q0NZPnUZ8iw6Zld42YLtu3R6u36bchJtS3kXqxmE",
+        "url": "https://docs.google.com/document/d/1xs2Q0NZPnUZ8iw6Zld42YLtu3R6u36bchJtS3kXqxmE"
+      },
+      "sheets": {
+        "id": "1gEQVz1mcGJXXSQ1uqJBNkjCZr6riVjwpgiUGxrUo794",
+        "url": "https://docs.google.com/spreadsheets/d/1gEQVz1mcGJXXSQ1uqJBNkjCZr6riVjwpgiUGxrUo794"
+      },
+      "slides": {
+        "id": "1b_AIIZRayEIHnYzKFRpEvkyDUv2MGWmJMXhMEQ29qlo",
+        "url": "https://docs.google.com/presentation/d/1b_AIIZRayEIHnYzKFRpEvkyDUv2MGWmJMXhMEQ29qlo"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8133-b96a-c15eb7e11679",
+        "url": "https://app.notion.com/p/40fce6de60898133b96ac15eb7e11679?pvs=204"
+      }
+    },
+    "slide_count": 233,
+    "excel_filename": "Denmark_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "47bd939a90d2ab1d880f6cee81c7af4639b244db7eb1c0d633da4087a99e8ad6",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Denmark.html"
+  },
+  {
+    "country": "Ecuador",
+    "slug": "Ecuador",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "c9c30e551064a11b8a016107b7e0e1a5cb82a5cd0599187bc5e3009fcbb9d111",
+    "formats": {
+      "docs": {
+        "id": "1bpDR4epbbsRpEmSoSAU7I0NOng5ajB-F09Csu46LzQ4",
+        "url": "https://docs.google.com/document/d/1bpDR4epbbsRpEmSoSAU7I0NOng5ajB-F09Csu46LzQ4"
+      },
+      "sheets": {
+        "id": "1F4iP-rB9Ri-ZwoecKpvMhBGmRVEwCnkROj0pdJheEGo",
+        "url": "https://docs.google.com/spreadsheets/d/1F4iP-rB9Ri-ZwoecKpvMhBGmRVEwCnkROj0pdJheEGo"
+      },
+      "slides": {
+        "id": "1SgRg_SNEWJ6vPMCnXf6yG_KG5lrRgV-Rz-A5MU2wUzY",
+        "url": "https://docs.google.com/presentation/d/1SgRg_SNEWJ6vPMCnXf6yG_KG5lrRgV-Rz-A5MU2wUzY"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81d2-8e42-f6f405a965de",
+        "url": "https://app.notion.com/p/40fce6de608981d28e42f6f405a965de?pvs=204"
+      }
+    },
+    "slide_count": 268,
+    "excel_filename": "Ecuador_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "cf826e422d22bb8e20c493d58e3ef73d4fc6961dd7090ad4302d17e39b0dc4c2",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Ecuador.html"
+  },
+  {
+    "country": "Egypt",
+    "slug": "Egypt",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "70871c113832bfc7d22dc4c0cba26d5e64510cbaa5a35a2a5b99a392fe5e31a9",
+    "formats": {
+      "docs": {
+        "id": "1Z81tEakEXNSPm6_mWfSj6XYu-cShYAiL97x2k6JF-UY",
+        "url": "https://docs.google.com/document/d/1Z81tEakEXNSPm6_mWfSj6XYu-cShYAiL97x2k6JF-UY"
+      },
+      "sheets": {
+        "id": "1NlXrRPPdYronT7Dus2K7S1hp9qKk42BFUsk-mqqziDM",
+        "url": "https://docs.google.com/spreadsheets/d/1NlXrRPPdYronT7Dus2K7S1hp9qKk42BFUsk-mqqziDM"
+      },
+      "slides": {
+        "id": "15HGc_-RBud3Od9eg42xJpB2WhUckncvK-wiu7Ub_QMk",
+        "url": "https://docs.google.com/presentation/d/15HGc_-RBud3Od9eg42xJpB2WhUckncvK-wiu7Ub_QMk"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81da-a4de-d3c78e5d2e8f",
+        "url": "https://app.notion.com/p/40fce6de608981daa4ded3c78e5d2e8f?pvs=204"
+      }
+    },
+    "slide_count": 270,
+    "excel_filename": "Egypt_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "fca5e0e20687af7ef09fedcd5fa045fd8f158ba5379c01687ce1194a0f158dbd",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Egypt.html"
+  },
+  {
+    "country": "Finland",
+    "slug": "Finland",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "2292a472eb69b08518c5047630a90ff55f554f6bb7f79cb986ab4a0082335e51",
+    "formats": {
+      "docs": {
+        "id": "1v_gWwxkP1BDj2r0mCC5AackjbEQqA7-05JFi7GDIVZo",
+        "url": "https://docs.google.com/document/d/1v_gWwxkP1BDj2r0mCC5AackjbEQqA7-05JFi7GDIVZo"
+      },
+      "sheets": {
+        "id": "1PWvJ-clvYODrV51k8lsluBKrgb6Mk4vNg3pquNXRTyE",
+        "url": "https://docs.google.com/spreadsheets/d/1PWvJ-clvYODrV51k8lsluBKrgb6Mk4vNg3pquNXRTyE"
+      },
+      "slides": {
+        "id": "133NoFoaxkZtuiH1lbcJ-ekDkw-ujoU0I9HSEwJpMgeE",
+        "url": "https://docs.google.com/presentation/d/133NoFoaxkZtuiH1lbcJ-ekDkw-ujoU0I9HSEwJpMgeE"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8103-acff-df0d6ee99a80",
+        "url": "https://app.notion.com/p/40fce6de60898103acffdf0d6ee99a80?pvs=204"
+      }
+    },
+    "slide_count": 237,
+    "excel_filename": "Finland_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "83197f1bce39e7e358d1f593ab56b8512da550919f17e64e9f042579f89ab492",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Finland.html"
+  },
+  {
+    "country": "France",
+    "slug": "France",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "6eee10651b09f156a8b310d1ffe743e2e10111b429e0f82f44f75b8cc10b0ee8",
+    "formats": {
+      "docs": {
+        "id": "10O08EqFnvEFb4W__FpYZFINztiZpgS-ceOyE0t963x0",
+        "url": "https://docs.google.com/document/d/10O08EqFnvEFb4W__FpYZFINztiZpgS-ceOyE0t963x0"
+      },
+      "sheets": {
+        "id": "1wVD9wzjkGodj4GV2ylYdgf0zdmTAZasLunota6CM1UQ",
+        "url": "https://docs.google.com/spreadsheets/d/1wVD9wzjkGodj4GV2ylYdgf0zdmTAZasLunota6CM1UQ"
+      },
+      "slides": {
+        "id": "11IK1t1Qm42bnLM9LNqttzwxWxOMzvjeADusgvAucB9o",
+        "url": "https://docs.google.com/presentation/d/11IK1t1Qm42bnLM9LNqttzwxWxOMzvjeADusgvAucB9o"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8152-9bb4-f2b71f3ab521",
+        "url": "https://app.notion.com/p/40fce6de608981529bb4f2b71f3ab521?pvs=204"
+      }
+    },
+    "slide_count": 234,
+    "excel_filename": "France_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "ef72d1cb7d7ec1d901a13292a1fb19bdae17e9dc536a52483ac257134fa6a4f4",
+    "live_html_url": "https://nbnayak88.github.io/payroll/France.html"
+  },
+  {
+    "country": "Germany",
+    "slug": "Germany",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "07946105690e85d7f94a168b433eb088935818e52c8529571ae427d7fe067ad1",
+    "formats": {
+      "docs": {
+        "id": "14946aC8mahsw6I7Lwn3tWHuQUBJzE6JPz9Xm-f_v9vU",
+        "url": "https://docs.google.com/document/d/14946aC8mahsw6I7Lwn3tWHuQUBJzE6JPz9Xm-f_v9vU"
+      },
+      "sheets": {
+        "id": "14z4Khc9z2KrdmLUBpDAy_f1q6lRMruna6e7KkvQbvhI",
+        "url": "https://docs.google.com/spreadsheets/d/14z4Khc9z2KrdmLUBpDAy_f1q6lRMruna6e7KkvQbvhI"
+      },
+      "slides": {
+        "id": "14A4DsqN23VzDWr48x5uvZxiS_7gMkUagziwIq82BWkg",
+        "url": "https://docs.google.com/presentation/d/14A4DsqN23VzDWr48x5uvZxiS_7gMkUagziwIq82BWkg"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81dc-b9eb-e7d2cb8cda47",
+        "url": "https://app.notion.com/p/40fce6de608981dcb9ebe7d2cb8cda47?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Germany_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "11956340bb0a28db249f864bb7028cf4cd6c2bff27d26959037a11726f1e7bd1",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Germany.html"
+  },
+  {
+    "country": "Greece",
+    "slug": "Greece",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "96246bb20b5ad2ba077308f88dce10483651f22a2d604dcaae3105fbc46461b0",
+    "formats": {
+      "docs": {
+        "id": "1OWDHyE3xtsnFhgAF-X0oHb8Mz3MXL0hJsO1rh8kqMXM",
+        "url": "https://docs.google.com/document/d/1OWDHyE3xtsnFhgAF-X0oHb8Mz3MXL0hJsO1rh8kqMXM"
+      },
+      "sheets": {
+        "id": "10oOC-7g8OVO4D5AECdaFK0mGG6sfutr227OULdsDa9Q",
+        "url": "https://docs.google.com/spreadsheets/d/10oOC-7g8OVO4D5AECdaFK0mGG6sfutr227OULdsDa9Q"
+      },
+      "slides": {
+        "id": "1hRTzZdPfqE0RezXCrdC_hF4Ke98VsZila04FO1buLuo",
+        "url": "https://docs.google.com/presentation/d/1hRTzZdPfqE0RezXCrdC_hF4Ke98VsZila04FO1buLuo"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8126-8726-f91213590ff7",
+        "url": "https://app.notion.com/p/40fce6de608981268726f91213590ff7?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Greece_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "d8cb9c4ed0c91e4465208c172e0ed5ccb678eb242a312b7b80ee7085239e2259",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Greece.html"
+  },
+  {
+    "country": "Guyana",
+    "slug": "Guyana",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "1a25c1e2e7bf9397da145351d59a69c1d61faeb18d46df0d5ca3b43d2d3e99c5",
+    "formats": {
+      "docs": {
+        "id": "1f32fuiin3e-hztas12oylAGBqwNB8jaIj_cdxjcLga0",
+        "url": "https://docs.google.com/document/d/1f32fuiin3e-hztas12oylAGBqwNB8jaIj_cdxjcLga0"
+      },
+      "sheets": {
+        "id": "1br0jjstB-XfnDqj7ady8jr8_obAxu9BuK_zOUOn2_W8",
+        "url": "https://docs.google.com/spreadsheets/d/1br0jjstB-XfnDqj7ady8jr8_obAxu9BuK_zOUOn2_W8"
+      },
+      "slides": {
+        "id": "1IICY6MqrKcD4nFi_6mWle31w41uBA4gcPTxEfnGHifc",
+        "url": "https://docs.google.com/presentation/d/1IICY6MqrKcD4nFi_6mWle31w41uBA4gcPTxEfnGHifc"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81d1-a484-c0372d52187e",
+        "url": "https://app.notion.com/p/40fce6de608981d1a484c0372d52187e?pvs=204"
+      }
+    },
+    "slide_count": 267,
+    "excel_filename": "Guyana_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "498502a1b9166cd5251d0286260442bf0b464d9294f30b71a04a429cfd2b4b78",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Guyana.html"
+  },
+  {
+    "country": "Hong Kong",
+    "slug": "Hong_Kong",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "ce50d876a833d6fb462d0219463a5ca476a100db3558273183e9d6afa481242b",
+    "formats": {
+      "docs": {
+        "id": "1-gwQ79SkKUJiGTDRFTx8tdAJ9rUdI8SgIvThrI79aak",
+        "url": "https://docs.google.com/document/d/1-gwQ79SkKUJiGTDRFTx8tdAJ9rUdI8SgIvThrI79aak"
+      },
+      "sheets": {
+        "id": "11JpuyGS7ARpuyCgDdS4UEtsJ4DKOfSE-V4D7bgklMIA",
+        "url": "https://docs.google.com/spreadsheets/d/11JpuyGS7ARpuyCgDdS4UEtsJ4DKOfSE-V4D7bgklMIA/edit?usp=drivesdk"
+      },
+      "slides": {
+        "id": "1rZSM35TeOiFsqdRMdzJ0DjWkm-qKjthFlvnz5icOAOw",
+        "url": "https://docs.google.com/presentation/d/1rZSM35TeOiFsqdRMdzJ0DjWkm-qKjthFlvnz5icOAOw"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81e1-8d71-e5985acc5dce",
+        "url": "https://app.notion.com/p/40fce6de608981e18d71e5985acc5dce?pvs=204"
+      }
+    },
+    "slide_count": 269,
+    "excel_filename": "Hong_Kong_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "c78429afd4aee0941759c397d7f8ad0d08cdf4912ee1858eddef3c80a9952924",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Hong_Kong.html"
+  },
+  {
+    "country": "Hungary",
+    "slug": "Hungary",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "c35c698e65574c8487f8a54db9ed36bbff958d50a4ff7a55b0aed73ebf73a682",
+    "formats": {
+      "docs": {
+        "id": "185uHlKdAF7YAzG-2Haz8Wb-4svQOWqsA9DvVbto5b80",
+        "url": "https://docs.google.com/document/d/185uHlKdAF7YAzG-2Haz8Wb-4svQOWqsA9DvVbto5b80"
+      },
+      "sheets": {
+        "id": "1iEdI6Cwco680ai4JRe2q6vjON4Wv_Yjmb3ZGW20WoOM",
+        "url": "https://docs.google.com/spreadsheets/d/1iEdI6Cwco680ai4JRe2q6vjON4Wv_Yjmb3ZGW20WoOM"
+      },
+      "slides": {
+        "id": "12R2oAiYwjqo6sgpdoNixOQ778p5wphHIwO9f4hGdDcM",
+        "url": "https://docs.google.com/presentation/d/12R2oAiYwjqo6sgpdoNixOQ778p5wphHIwO9f4hGdDcM"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8128-afb7-e280ef8c6e2c",
+        "url": "https://app.notion.com/p/40fce6de60898128afb7e280ef8c6e2c?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Hungary_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "01c08b6f1d09538cb8a92cdd6e4eb14bacc62ca316a25da0dde28db495587c54",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Hungary.html"
+  },
+  {
+    "country": "India",
+    "slug": "India",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "d7c6c2c1460f013bdd42bafbc054623462df96760c4e1e66f153f3dc73d858fc",
+    "formats": {
+      "docs": {
+        "id": "178Qy5aa8_-pZQT9z8rcZHQB0gV3wE12SjNMsHtvOeKY",
+        "url": "https://docs.google.com/document/d/178Qy5aa8_-pZQT9z8rcZHQB0gV3wE12SjNMsHtvOeKY"
+      },
+      "sheets": {
+        "id": "1O1iM_mLV6jvruFN-CiGFbWuVCGmQacVsAg2opKrJOH8",
+        "url": "https://docs.google.com/spreadsheets/d/1O1iM_mLV6jvruFN-CiGFbWuVCGmQacVsAg2opKrJOH8"
+      },
+      "slides": {
+        "id": "1NcZ5N_MUIoV2D4N38UtochnZr3SKDGINdhLgn3l6sM0",
+        "url": "https://docs.google.com/presentation/d/1NcZ5N_MUIoV2D4N38UtochnZr3SKDGINdhLgn3l6sM0"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8197-a1b3-dc7ce13c86ae",
+        "url": "https://app.notion.com/p/40fce6de60898197a1b3dc7ce13c86ae?pvs=204"
+      }
+    },
+    "slide_count": 278,
+    "excel_filename": "India_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "fec84e71b45da99d32bf1d8a5fd42889a559219643f6aba23f2435cba87c85b9",
+    "live_html_url": "https://nbnayak88.github.io/payroll/India.html"
+  },
+  {
+    "country": "Indonesia",
+    "slug": "Indonesia",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "de37d7c4a2998991ec00d241c105fae4db1c344ebd182e3669292efa4279ab94",
+    "formats": {
+      "docs": {
+        "id": "1IhZ2vyjcHfGznTbq_ZzjwAzT4M2OanN8HRmO4cla9Oc",
+        "url": "https://docs.google.com/document/d/1IhZ2vyjcHfGznTbq_ZzjwAzT4M2OanN8HRmO4cla9Oc"
+      },
+      "sheets": {
+        "id": "1hyFH4ERslXwgfjYOGuK0KjhIDHBCU4leHirLlJ8I9uI",
+        "url": "https://docs.google.com/spreadsheets/d/1hyFH4ERslXwgfjYOGuK0KjhIDHBCU4leHirLlJ8I9uI"
+      },
+      "slides": {
+        "id": "1IDKSgI1i38m1DF7FUGsYhkkKgIZApqG8xjQHtQ12Lcw",
+        "url": "https://docs.google.com/presentation/d/1IDKSgI1i38m1DF7FUGsYhkkKgIZApqG8xjQHtQ12Lcw"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81d1-baac-e96fe901044b",
+        "url": "https://app.notion.com/p/40fce6de608981d1baace96fe901044b?pvs=204"
+      }
+    },
+    "slide_count": 271,
+    "excel_filename": "Indonesia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "bd24c4aab0d9a0a8406a1dd440a7adc2a3d9846a3c6cf600386318b78d6d2c01",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Indonesia.html"
+  },
+  {
+    "country": "Iraq",
+    "slug": "Iraq",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "ce1cdffa344e81860c4dbe169eb0740035b0d8ddf5d7086bb2b5a90bdfaf3cb5",
+    "formats": {
+      "docs": {
+        "id": "1lBoal7uOWlxKExgtDDDKlG9u6373KdA5sOgXI2I5IZM",
+        "url": "https://docs.google.com/document/d/1lBoal7uOWlxKExgtDDDKlG9u6373KdA5sOgXI2I5IZM"
+      },
+      "sheets": {
+        "id": "1AvtDzPVndRQtwhhHRg7YIdgBUvxmrwDMh4PugVMs38Q",
+        "url": "https://docs.google.com/spreadsheets/d/1AvtDzPVndRQtwhhHRg7YIdgBUvxmrwDMh4PugVMs38Q"
+      },
+      "slides": {
+        "id": "1_2UWueoHBGOQynK-dCpv4cWLDrvXhsX-Yn7DPrNnjdY",
+        "url": "https://docs.google.com/presentation/d/1_2UWueoHBGOQynK-dCpv4cWLDrvXhsX-Yn7DPrNnjdY"
+      },
+      "notion": {
+        "id": "40fce6de-6089-818d-ba11-cac4dcc2ae28",
+        "url": "https://app.notion.com/p/40fce6de6089818dba11cac4dcc2ae28?pvs=204"
+      }
+    },
+    "slide_count": 273,
+    "excel_filename": "Iraq_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "ae0c52e287b3a0b18821289553d5a7afceabb8e5259e9f554670e3f2b9182589",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Iraq.html"
+  },
+  {
+    "country": "Ireland",
+    "slug": "Ireland",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "0fa9ee3e8d2d0793461275f5a3aef1fc84edf957084a68eef23d4b52ecdc7b0d",
+    "formats": {
+      "docs": {
+        "id": "1HA6P2MFa60RiYEWZGNnlL9P4rUbYbof9aqDoorphWEY",
+        "url": "https://docs.google.com/document/d/1HA6P2MFa60RiYEWZGNnlL9P4rUbYbof9aqDoorphWEY"
+      },
+      "sheets": {
+        "id": "1LhT-1YXWZ3efLJj2PbUWDJ3JipkAVLXk4kUiCTh4lm8",
+        "url": "https://docs.google.com/spreadsheets/d/1LhT-1YXWZ3efLJj2PbUWDJ3JipkAVLXk4kUiCTh4lm8"
+      },
+      "slides": {
+        "id": "1tKS26I1wuZhPuMbTDwWyg48jMj1DlJw9U1prgZNUbEg",
+        "url": "https://docs.google.com/presentation/d/1tKS26I1wuZhPuMbTDwWyg48jMj1DlJw9U1prgZNUbEg"
+      },
+      "notion": {
+        "id": "40fce6de-6089-812b-b858-c9cc999460fc",
+        "url": "https://app.notion.com/p/40fce6de6089812bb858c9cc999460fc?pvs=204"
+      }
+    },
+    "slide_count": 234,
+    "excel_filename": "Ireland_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "cf030d6eeb4a75b35958875d3868aaefa13596c74953c306ce3c7905e332386b",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Ireland.html"
+  },
+  {
+    "country": "Italy",
+    "slug": "Italy",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "a58e9572107d67bf59c927c380a5b695cceee95c75c37dc0ec3687aea6d2638c",
+    "formats": {
+      "docs": {
+        "id": "1KhbF24yKnm9CO1DRH8Bi6JBj-cyrl2X7YOyjkLnrMsE",
+        "url": "https://docs.google.com/document/d/1KhbF24yKnm9CO1DRH8Bi6JBj-cyrl2X7YOyjkLnrMsE"
+      },
+      "sheets": {
+        "id": "1OcXVthDoKAyff_vVzpqHbaLc-ttatiaKpZqwAqoUl7Q",
+        "url": "https://docs.google.com/spreadsheets/d/1OcXVthDoKAyff_vVzpqHbaLc-ttatiaKpZqwAqoUl7Q"
+      },
+      "slides": {
+        "id": "1eWQls6yb8S-vP4mVoWDKxT8QVi-WtyjE1V2GE5xOmCc",
+        "url": "https://docs.google.com/presentation/d/1eWQls6yb8S-vP4mVoWDKxT8QVi-WtyjE1V2GE5xOmCc"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81a2-b727-c87c1e600f7e",
+        "url": "https://app.notion.com/p/40fce6de608981a2b727c87c1e600f7e?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Italy_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "80083113194486028b9c44c46ea4b005f0dd8fe3702bf00292d7df07f1bc9435",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Italy.html"
+  },
+  {
+    "country": "Japan",
+    "slug": "Japan",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "d66ddbbfaccb8d33728cd5220a785940e0f65384660ae722fccf034a486f0f1d",
+    "formats": {
+      "docs": {
+        "id": "1qgkXnD100zwyLwhIOlHayY1fy0-Av2MJISSACxClpy0",
+        "url": "https://docs.google.com/document/d/1qgkXnD100zwyLwhIOlHayY1fy0-Av2MJISSACxClpy0"
+      },
+      "sheets": {
+        "id": "1pu8odYvIC7SQY69SWIoZTb_reQKMmgfUGjA3hBHoqwU",
+        "url": "https://docs.google.com/spreadsheets/d/1pu8odYvIC7SQY69SWIoZTb_reQKMmgfUGjA3hBHoqwU"
+      },
+      "slides": {
+        "id": "1sCwmk__w0KQwgzrPujFZSF_hlvCvJJE8gpDNExb-5bk",
+        "url": "https://docs.google.com/presentation/d/1sCwmk__w0KQwgzrPujFZSF_hlvCvJJE8gpDNExb-5bk"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81ec-bc5f-d0e34eca86a0",
+        "url": "https://app.notion.com/p/40fce6de608981ecbc5fd0e34eca86a0?pvs=204"
+      }
+    },
+    "slide_count": 277,
+    "excel_filename": "Japan_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "c6b97fc656876468a00ad0f029bfeecc43567107ad5c220a74b163760f4e7732",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Japan.html"
+  },
+  {
+    "country": "Kuwait",
+    "slug": "Kuwait",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "e5bf706a311a5c12e06a96b2a8cf76fe8c7a0468ebed7e66813efe863ddb7169",
+    "formats": {
+      "docs": {
+        "id": "1pO1Gy3SM7JpN0DEcvk-4MYYPXd7mPu7EDs3EQY5g07U",
+        "url": "https://docs.google.com/document/d/1pO1Gy3SM7JpN0DEcvk-4MYYPXd7mPu7EDs3EQY5g07U"
+      },
+      "sheets": {
+        "id": "1ktxmnCOySy_NZBXyh1cp0aTYdqwWRQO_HlfilsF_Q1g",
+        "url": "https://docs.google.com/spreadsheets/d/1ktxmnCOySy_NZBXyh1cp0aTYdqwWRQO_HlfilsF_Q1g"
+      },
+      "slides": {
+        "id": "1juV--sWy6Z4IkEceCo_gE3k_oaAa4Y_t4DoBup_MxAM",
+        "url": "https://docs.google.com/presentation/d/1juV--sWy6Z4IkEceCo_gE3k_oaAa4Y_t4DoBup_MxAM"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81aa-be9a-fcd20568adba",
+        "url": "https://app.notion.com/p/40fce6de608981aabe9afcd20568adba?pvs=204"
+      }
+    },
+    "slide_count": 275,
+    "excel_filename": "Kuwait_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "b2915f6cac1c81e46e060d60f069d4aefa04e7b8efe87a45b6d6c0eb2e9991cc",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Kuwait.html"
+  },
+  {
+    "country": "Malaysia",
+    "slug": "Malaysia",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "088036a63353b697b6a1567b45c73a0be33199d6dfc84a0acd9ab439c59d4f7b",
+    "formats": {
+      "docs": {
+        "id": "1sS3NgeiKKhBMcraC5OXCfWDTVZ5bBM3ul0MyZgZMwLU",
+        "url": "https://docs.google.com/document/d/1sS3NgeiKKhBMcraC5OXCfWDTVZ5bBM3ul0MyZgZMwLU"
+      },
+      "sheets": {
+        "id": "1BhLmvKmaHI2utCrvXhEQikI_dz2pdiBZnXeXx258yGM",
+        "url": "https://docs.google.com/spreadsheets/d/1BhLmvKmaHI2utCrvXhEQikI_dz2pdiBZnXeXx258yGM"
+      },
+      "slides": {
+        "id": "1s_tpSsbbzQx4aAmLszpvrBL2wSTEByMbOuynX7mdRPo",
+        "url": "https://docs.google.com/presentation/d/1s_tpSsbbzQx4aAmLszpvrBL2wSTEByMbOuynX7mdRPo"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8113-a015-d5d3c19359ea",
+        "url": "https://app.notion.com/p/40fce6de60898113a015d5d3c19359ea?pvs=204"
+      }
+    },
+    "slide_count": 271,
+    "excel_filename": "Malaysia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "838e897b188f229df09ace8866cfa8c979f7f21def49d5dfad1ade412e89b6a1",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Malaysia.html"
+  },
+  {
+    "country": "Netherlands",
+    "slug": "Netherlands",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "b408a4f8aca56834435a7dfdfa524072d59d42fd4fe2a39331dc5b338357c108",
+    "formats": {
+      "docs": {
+        "id": "1oEOdck44NxpgD79oZ1C8UAuSPsgAS3GaeLQ6hcl_eDA",
+        "url": "https://docs.google.com/document/d/1oEOdck44NxpgD79oZ1C8UAuSPsgAS3GaeLQ6hcl_eDA"
+      },
+      "sheets": {
+        "id": "1hmd9njNjczPkf7KOvkU8SuK-tXUx-rL6iCOXO1wOY9M",
+        "url": "https://docs.google.com/spreadsheets/d/1hmd9njNjczPkf7KOvkU8SuK-tXUx-rL6iCOXO1wOY9M"
+      },
+      "slides": {
+        "id": "1XmmClxoU_W7ZhZ0tkaqnGDmR2TqxvITqZFj_Q-SLvs8",
+        "url": "https://docs.google.com/presentation/d/1XmmClxoU_W7ZhZ0tkaqnGDmR2TqxvITqZFj_Q-SLvs8/edit?usp=drivesdk"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81dc-8237-ecbeea073c49",
+        "url": "https://app.notion.com/p/40fce6de608981dc8237ecbeea073c49?pvs=204"
+      }
+    },
+    "slide_count": 235,
+    "excel_filename": "Netherlands_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "4df3cbd7702f8affe588a82c4f5db1fa840b50b362294776c1ddc4612a0172c6",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Netherlands.html"
+  },
+  {
+    "country": "New Zealand",
+    "slug": "New_Zealand",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "9cdaa30f0dc9ad5da8b30b36d5029c9ac2f10322186d3f083ad5e049e457c8af",
+    "formats": {
+      "docs": {
+        "id": "1gZcpPEGwxIoR4fZDsHYkeG-sITF0d3u6FWmhIIDlu4s",
+        "url": "https://docs.google.com/document/d/1gZcpPEGwxIoR4fZDsHYkeG-sITF0d3u6FWmhIIDlu4s"
+      },
+      "sheets": {
+        "id": "1XPhEfWd57DLjAQoCHG5QgS1I0iqszp0UXIYmBp3ADDM",
+        "url": "https://docs.google.com/spreadsheets/d/1XPhEfWd57DLjAQoCHG5QgS1I0iqszp0UXIYmBp3ADDM"
+      },
+      "slides": {
+        "id": "1wAJcZbnkq7apjzZGlbwPHGi_9XTLhcyxlZD0-BRceHI",
+        "url": "https://docs.google.com/presentation/d/1wAJcZbnkq7apjzZGlbwPHGi_9XTLhcyxlZD0-BRceHI/edit?usp=drivesdk"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81d7-bc37-caea72d63eb5",
+        "url": "https://app.notion.com/p/40fce6de608981d7bc37caea72d63eb5?pvs=204"
+      }
+    },
+    "slide_count": 270,
+    "excel_filename": "New_Zealand_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "e3f88d3638c86e70b137b230e8e7a9efb9875909a368ebbeca4b709a8d628cb3",
+    "live_html_url": "https://nbnayak88.github.io/payroll/New_Zealand.html"
+  },
+  {
+    "country": "Norway",
+    "slug": "Norway",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "3de23b6426f871bcdf36c774e01069b3e2e1dc86439899ce14b919d3cc9eb060",
+    "formats": {
+      "docs": {
+        "id": "1K6jFIDJ1dI2aoIViXw_GyjdJ4xIGw7RPCo6cKFBQgZ0",
+        "url": "https://docs.google.com/document/d/1K6jFIDJ1dI2aoIViXw_GyjdJ4xIGw7RPCo6cKFBQgZ0"
+      },
+      "sheets": {
+        "id": "1SzmlKUCvLOFBfg7blRqMfROMCm-D7GtcreoaPbPMF5k",
+        "url": "https://docs.google.com/spreadsheets/d/1SzmlKUCvLOFBfg7blRqMfROMCm-D7GtcreoaPbPMF5k"
+      },
+      "slides": {
+        "id": "1S241txwWw8JCntALSLpIzXQJe4MKgdwnNrpfTeNIxIo",
+        "url": "https://docs.google.com/presentation/d/1S241txwWw8JCntALSLpIzXQJe4MKgdwnNrpfTeNIxIo"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8191-8c59-f2928ef0e1f2",
+        "url": "https://app.notion.com/p/40fce6de608981918c59f2928ef0e1f2?pvs=204"
+      }
+    },
+    "slide_count": 234,
+    "excel_filename": "Norway_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "a2b4be88fcc2ec23c46ed4992960b50baab8a8f51fa8a1d145f9898855b83b64",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Norway.html"
+  },
+  {
+    "country": "Oman",
+    "slug": "Oman",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "5919e4c65fd219d83be700d8abf6f893c6dd8fee08496b1064e3ea72145571f5",
+    "formats": {
+      "docs": {
+        "id": "19ONsXs-H5kiRPytDUg5TXVyLzDQ052b0d3-e5nOrk0M",
+        "url": "https://docs.google.com/document/d/19ONsXs-H5kiRPytDUg5TXVyLzDQ052b0d3-e5nOrk0M"
+      },
+      "sheets": {
+        "id": "1JbAuIn-jKXhdWpKfOS4nGTBIo-NUqY0zgKGTUlQ648Y",
+        "url": "https://docs.google.com/spreadsheets/d/1JbAuIn-jKXhdWpKfOS4nGTBIo-NUqY0zgKGTUlQ648Y"
+      },
+      "slides": {
+        "id": "1dKH7nVaNIGu0hj_hWH3N-20hNKZ89pebtrkjYOhOURI",
+        "url": "https://docs.google.com/presentation/d/1dKH7nVaNIGu0hj_hWH3N-20hNKZ89pebtrkjYOhOURI"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81ab-a273-d35139818ded",
+        "url": "https://app.notion.com/p/40fce6de608981aba273d35139818ded?pvs=204"
+      }
+    },
+    "slide_count": 274,
+    "excel_filename": "Oman_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "638860a763d1ddff12efe4b7c17dca06841ff3a3bf1458ce84ce986222242b31",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Oman.html"
+  },
+  {
+    "country": "Paraguay",
+    "slug": "Paraguay",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "946167faae985d6c94eccbeffb4810df396127e373ee7122828db661f5b3b80c",
+    "formats": {
+      "docs": {
+        "id": "1LobOsPscuKPyYHSk9zg44Lby42pY6yj4EQmFnOiAjs0",
+        "url": "https://docs.google.com/document/d/1LobOsPscuKPyYHSk9zg44Lby42pY6yj4EQmFnOiAjs0"
+      },
+      "sheets": {
+        "id": "1j24h2vmYaMpoqO5ZZsazxWHzRzPUiLFPwijUhN4hUK8",
+        "url": "https://docs.google.com/spreadsheets/d/1j24h2vmYaMpoqO5ZZsazxWHzRzPUiLFPwijUhN4hUK8"
+      },
+      "slides": {
+        "id": "1SR4ygl3qT2ZZTjQHBp-DTaGvlmdpqApE3d5QWJ1DRn4",
+        "url": "https://docs.google.com/presentation/d/1SR4ygl3qT2ZZTjQHBp-DTaGvlmdpqApE3d5QWJ1DRn4"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8132-97dd-c5058c0fd9ab",
+        "url": "https://app.notion.com/p/40fce6de6089813297ddc5058c0fd9ab?pvs=204"
+      }
+    },
+    "slide_count": 268,
+    "excel_filename": "Paraguay_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "a6c1f99df8d3b3b9a12871878efe13ec9764ca88dc7af6eea33e05335b7e2e4f",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Paraguay.html"
+  },
+  {
+    "country": "Peru",
+    "slug": "Peru",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "eb89e44985caf426385390576613b2ac5b55bdb78c759b8704f895681ecd9de3",
+    "formats": {
+      "docs": {
+        "id": "16f_Mt4xSqxOjEWq6dsXfaGu5Bj-z5YAvx9RLvUpn1MM",
+        "url": "https://docs.google.com/document/d/16f_Mt4xSqxOjEWq6dsXfaGu5Bj-z5YAvx9RLvUpn1MM"
+      },
+      "sheets": {
+        "id": "1-MQltf0VcpcUK_j_xMUhYnx4ieOL_546q1XWt83Yt7s",
+        "url": "https://docs.google.com/spreadsheets/d/1-MQltf0VcpcUK_j_xMUhYnx4ieOL_546q1XWt83Yt7s"
+      },
+      "slides": {
+        "id": "1n1nW6NnkmWpsG4u6D0dNw_70wzGzcyE5fW402YED_wQ",
+        "url": "https://docs.google.com/presentation/d/1n1nW6NnkmWpsG4u6D0dNw_70wzGzcyE5fW402YED_wQ"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8170-a562-ebae71b6ab09",
+        "url": "https://app.notion.com/p/40fce6de60898170a562ebae71b6ab09?pvs=204"
+      }
+    },
+    "slide_count": 269,
+    "excel_filename": "Peru_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "3601d3eca21c8a060097323445eae34c1eb932c1581cb604dddaaaa6c664c9d7",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Peru.html"
+  },
+  {
+    "country": "Philippines",
+    "slug": "Philippines",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "0679f5fafba2006478d548fc09af7f7ab0ddc6f3edd4b0b977ba988f46fa4368",
+    "formats": {
+      "docs": {
+        "id": "1mEFpfiH3fE2rKXggdzuYP4tAjB_L63HZop7f6ev7Hxg",
+        "url": "https://docs.google.com/document/d/1mEFpfiH3fE2rKXggdzuYP4tAjB_L63HZop7f6ev7Hxg"
+      },
+      "sheets": {
+        "id": "1RG6OqZY4_mc0k7JoCnXXL2oHC5v7cG_zBOaxP-_N7Mw",
+        "url": "https://docs.google.com/spreadsheets/d/1RG6OqZY4_mc0k7JoCnXXL2oHC5v7cG_zBOaxP-_N7Mw"
+      },
+      "slides": {
+        "id": "1TDDgP64N0uoqikH92yiv5UPn0ScW_IHP_qq-qaNYuXY",
+        "url": "https://docs.google.com/presentation/d/1TDDgP64N0uoqikH92yiv5UPn0ScW_IHP_qq-qaNYuXY"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8135-9f07-ee4ecfff1d32",
+        "url": "https://app.notion.com/p/40fce6de608981359f07ee4ecfff1d32?pvs=204"
+      }
+    },
+    "slide_count": 272,
+    "excel_filename": "Philippines_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "051dfb80d065a0b3034d7ce171ee011bd814d9e9b7c3845380772fefebdeb6ea",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Philippines.html"
+  },
+  {
+    "country": "Poland",
+    "slug": "Poland",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "6a03a08ceeb9063cda6ecc5e883e22327e62bf5c4886b41e98c1d9a62805975a",
+    "formats": {
+      "docs": {
+        "id": "1vw9gGTgV_aIttCbhzFlwFK2ti8iZHWieGktpz6qRmiA",
+        "url": "https://docs.google.com/document/d/1vw9gGTgV_aIttCbhzFlwFK2ti8iZHWieGktpz6qRmiA"
+      },
+      "sheets": {
+        "id": "1OJLLQp8wkFAXpRaDIfAsUb9dqfwqgxhVA7M9YhMSRIM",
+        "url": "https://docs.google.com/spreadsheets/d/1OJLLQp8wkFAXpRaDIfAsUb9dqfwqgxhVA7M9YhMSRIM"
+      },
+      "slides": {
+        "id": "1H7fP0lN-LcoV-zdvDUQJL36q9SW_CMJozOhCAvHsj0o",
+        "url": "https://docs.google.com/presentation/d/1H7fP0lN-LcoV-zdvDUQJL36q9SW_CMJozOhCAvHsj0o"
+      },
+      "notion": {
+        "id": "40fce6de-6089-816a-8434-dd65e4b760e7",
+        "url": "https://app.notion.com/p/40fce6de6089816a8434dd65e4b760e7?pvs=204"
+      }
+    },
+    "slide_count": 235,
+    "excel_filename": "Poland_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "ba85a18c69d9fa7b43949465b79c97d037af38119227cb0a8feb694ae8078a24",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Poland.html"
+  },
+  {
+    "country": "Portugal",
+    "slug": "Portugal",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "11f9e7b942cfae607c3c7b35d0871c03b45016f210d1e5eef9d6d60464693668",
+    "formats": {
+      "docs": {
+        "id": "1tFtiSSzU5_FhzvJGvSBOEc-E_kVrllEYlwliXHQHBlE",
+        "url": "https://docs.google.com/document/d/1tFtiSSzU5_FhzvJGvSBOEc-E_kVrllEYlwliXHQHBlE"
+      },
+      "sheets": {
+        "id": "1DfmcD7NI860p3f3k1HUbg7G_Muq96B8WSAb7zsUFfGI",
+        "url": "https://docs.google.com/spreadsheets/d/1DfmcD7NI860p3f3k1HUbg7G_Muq96B8WSAb7zsUFfGI"
+      },
+      "slides": {
+        "id": "1ddV8JXXjQ98JH4iJWw0hhtgN1glpeQyQtAZn0m2sPi0",
+        "url": "https://docs.google.com/presentation/d/1ddV8JXXjQ98JH4iJWw0hhtgN1glpeQyQtAZn0m2sPi0"
+      },
+      "notion": {
+        "id": "40fce6de-6089-813a-a746-fc4b64290ce6",
+        "url": "https://app.notion.com/p/40fce6de6089813aa746fc4b64290ce6?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Portugal_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "dc5987793fa077521aead3a8ad4d723621d53dbb4ffb94bb5bcc6189ced0fa4d",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Portugal.html"
+  },
+  {
+    "country": "Qatar",
+    "slug": "Qatar",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "79a129827d56b74546304dcc401dd1d2399b143846122c370e8ae2d622b127ee",
+    "formats": {
+      "docs": {
+        "id": "1dvjRtd9-tz_o2SFjrN5du7PpmUxD7Sb4Pqp6Ypm0xRY",
+        "url": "https://docs.google.com/document/d/1dvjRtd9-tz_o2SFjrN5du7PpmUxD7Sb4Pqp6Ypm0xRY"
+      },
+      "sheets": {
+        "id": "1-ZkNRVuS1-wh5Aum3Z7YZ0qX7rZlP0fKby5QPjqUlL4",
+        "url": "https://docs.google.com/spreadsheets/d/1-ZkNRVuS1-wh5Aum3Z7YZ0qX7rZlP0fKby5QPjqUlL4"
+      },
+      "slides": {
+        "id": "1sc971p9fvtCN0DTV0No4Cd0bJU46tCgFcmbCNkhDCKg",
+        "url": "https://docs.google.com/presentation/d/1sc971p9fvtCN0DTV0No4Cd0bJU46tCgFcmbCNkhDCKg"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8159-9622-e907c24d5575",
+        "url": "https://app.notion.com/p/40fce6de608981599622e907c24d5575?pvs=204"
+      }
+    },
+    "slide_count": 273,
+    "excel_filename": "Qatar_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "d2f321577a4b6d6047835f9a7242bb813933f6a84bac2f92942949df6ea20c5c",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Qatar.html"
+  },
+  {
+    "country": "Romania",
+    "slug": "Romania",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "5b68fb1ad75e11e25f57ca33b59dbd0db0270206b2194514e138e54b2a4f497d",
+    "formats": {
+      "docs": {
+        "id": "1uxQQgmowJTEitauWReoUW5k_ZTI3gyf78Mn87O56rHo",
+        "url": "https://docs.google.com/document/d/1uxQQgmowJTEitauWReoUW5k_ZTI3gyf78Mn87O56rHo"
+      },
+      "sheets": {
+        "id": "1_StldAIFRIe9ykgLd2wBhoWE0HuD0uIPi0T-0gZH3yc",
+        "url": "https://docs.google.com/spreadsheets/d/1_StldAIFRIe9ykgLd2wBhoWE0HuD0uIPi0T-0gZH3yc"
+      },
+      "slides": {
+        "id": "11tyfjq7DMxCsCiuYp_WBrsjwfZv2XvmxChFzu88zAjc",
+        "url": "https://docs.google.com/presentation/d/11tyfjq7DMxCsCiuYp_WBrsjwfZv2XvmxChFzu88zAjc"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8128-8401-e9462855dcab",
+        "url": "https://app.notion.com/p/40fce6de608981288401e9462855dcab?pvs=204"
+      }
+    },
+    "slide_count": 233,
+    "excel_filename": "Romania_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "fb43968dbcead3025446bdad4dd1ad9bde3340ba2a73b788cac31c4f7bab8cc3",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Romania.html"
+  },
+  {
+    "country": "Russia",
+    "slug": "Russia",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "7bc4692f2d560ce210c544e04ff766a23b32c5acd730eb6cd68e42f57b0740c8",
+    "formats": {
+      "docs": {
+        "id": "1HLXAa5CXELb_CxtbFW7etTxxsv9O5chIUg93VrcjHg0",
+        "url": "https://docs.google.com/document/d/1HLXAa5CXELb_CxtbFW7etTxxsv9O5chIUg93VrcjHg0"
+      },
+      "sheets": {
+        "id": "1HPH7UItZJruk6F8nJ2q6d4yVG1S8S03Hc3Gl6Sw9V2s",
+        "url": "https://docs.google.com/spreadsheets/d/1HPH7UItZJruk6F8nJ2q6d4yVG1S8S03Hc3Gl6Sw9V2s"
+      },
+      "slides": {
+        "id": "1m8eIa7C0YQK8ZNEoqkzG-FA4l8pSZ2JvHpV42aZ7kAI",
+        "url": "https://docs.google.com/presentation/d/1m8eIa7C0YQK8ZNEoqkzG-FA4l8pSZ2JvHpV42aZ7kAI"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8115-b6c7-e1c99414b731",
+        "url": "https://app.notion.com/p/40fce6de60898115b6c7e1c99414b731?pvs=204"
+      }
+    },
+    "slide_count": 234,
+    "excel_filename": "Russia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "35cc89c2e1d217a2cd4d547c090aafe945f453a41efa7380c9d0a3f0d141b91f",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Russia.html"
+  },
+  {
+    "country": "Saudi Arabia",
+    "slug": "Saudi_Arabia",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "214f4c1c272acbb1bce351696f90a8bb4c53d4f31babd07812ada9dfec72569d",
+    "formats": {
+      "docs": {
+        "id": "1aaDDWYFaam60gpcOAD9H6szEH2RPXRnKWEh_PGbPWmk",
+        "url": "https://docs.google.com/document/d/1aaDDWYFaam60gpcOAD9H6szEH2RPXRnKWEh_PGbPWmk"
+      },
+      "sheets": {
+        "id": "1aPu6LXPaKgDukn37hBdcZ4EN5-4nSTrX_Xxa9Xi8EQ0",
+        "url": "https://docs.google.com/spreadsheets/d/1aPu6LXPaKgDukn37hBdcZ4EN5-4nSTrX_Xxa9Xi8EQ0"
+      },
+      "slides": {
+        "id": "1rDsqRPHY8BbN3fR3PqrtTQP_NoFWpMrPa-o1JB3chWo",
+        "url": "https://docs.google.com/presentation/d/1rDsqRPHY8BbN3fR3PqrtTQP_NoFWpMrPa-o1JB3chWo"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8163-9b52-c70e1154b820",
+        "url": "https://app.notion.com/p/40fce6de608981639b52c70e1154b820?pvs=204"
+      }
+    },
+    "slide_count": 275,
+    "excel_filename": "Saudi_Arabia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "7b5ed44c1a76e6f817530ca40035340a6d80e03a9c4f8fd0032558cc1c70b8da",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Saudi_Arabia.html"
+  },
+  {
+    "country": "Singapore",
+    "slug": "Singapore",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "bb6c18b2d1ef3e0e17cf217a29bf7b7f35c20f870f9b313cd49cf1d89f5c3552",
+    "formats": {
+      "docs": {
+        "id": "1YC__CNYpYhbmslwTK9AEMWGE1bc4FI_vAQixGrx-axE",
+        "url": "https://docs.google.com/document/d/1YC__CNYpYhbmslwTK9AEMWGE1bc4FI_vAQixGrx-axE"
+      },
+      "sheets": {
+        "id": "1lvscEd8PzAtF7jx7vqMATIAXRLQdOBbk-Xq6ZzPteCg",
+        "url": "https://docs.google.com/spreadsheets/d/1lvscEd8PzAtF7jx7vqMATIAXRLQdOBbk-Xq6ZzPteCg"
+      },
+      "slides": {
+        "id": "16pZRXeu1G-NYm7C5I0YlFEDGW_rlHo44dG_s99X8hyY",
+        "url": "https://docs.google.com/presentation/d/16pZRXeu1G-NYm7C5I0YlFEDGW_rlHo44dG_s99X8hyY"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81d2-a937-d87d518d6226",
+        "url": "https://app.notion.com/p/40fce6de608981d2a937d87d518d6226?pvs=204"
+      }
+    },
+    "slide_count": 277,
+    "excel_filename": "Singapore_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "e4491346b28a6c3fcb0ca1237ef9bd71fca061fb1025e9a02be2732fa210dbfc",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Singapore.html"
+  },
+  {
+    "country": "Slovakia",
+    "slug": "Slovakia",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "53767eb037dd80ff380d50458d05f5145111efdba76eafbf821138a676cac626",
+    "formats": {
+      "docs": {
+        "id": "1OvRU6hR2pJYrZOM-n8fzcJ_yU89loUugzx-ddIvpJsY",
+        "url": "https://docs.google.com/document/d/1OvRU6hR2pJYrZOM-n8fzcJ_yU89loUugzx-ddIvpJsY"
+      },
+      "sheets": {
+        "id": "1Umu1-hN7Yvsk-iNPowvzjE64xPoYgCrE-IDBj3t_Tko",
+        "url": "https://docs.google.com/spreadsheets/d/1Umu1-hN7Yvsk-iNPowvzjE64xPoYgCrE-IDBj3t_Tko"
+      },
+      "slides": {
+        "id": "1iW0WZY6IC8O_4XDjJLhA8HWM9FpeSpx1V1phDlghXvo",
+        "url": "https://docs.google.com/presentation/d/1iW0WZY6IC8O_4XDjJLhA8HWM9FpeSpx1V1phDlghXvo"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8173-87f2-c512877166a5",
+        "url": "https://app.notion.com/p/40fce6de6089817387f2c512877166a5?pvs=204"
+      }
+    },
+    "slide_count": 235,
+    "excel_filename": "Slovakia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "294f7695ee3602a4140ddf47063d1351d066fd8b1a8fab4c263547254334b932",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Slovakia.html"
+  },
+  {
+    "country": "Slovenia",
+    "slug": "Slovenia",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "52c8e85e1be028f899439ca6da9e5ecaa25d31ef64ef2a660ebf96c9b9681b00",
+    "formats": {
+      "docs": {
+        "id": "1YpOl8J8UU_a5O51BsPDXZ50mmWXqpwVAAAQY799rhh0",
+        "url": "https://docs.google.com/document/d/1YpOl8J8UU_a5O51BsPDXZ50mmWXqpwVAAAQY799rhh0"
+      },
+      "sheets": {
+        "id": "1CkgeE3JBncSjwyygAnW5yGwJ72-l4p1M0DspEeqtnFU",
+        "url": "https://docs.google.com/spreadsheets/d/1CkgeE3JBncSjwyygAnW5yGwJ72-l4p1M0DspEeqtnFU"
+      },
+      "slides": {
+        "id": "1hbDO5oTGo8kJfwwWM-lJd4ZuLtNzXUuUk7Yz7QC20Xg",
+        "url": "https://docs.google.com/presentation/d/1hbDO5oTGo8kJfwwWM-lJd4ZuLtNzXUuUk7Yz7QC20Xg"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8173-8e8d-e0e210708b43",
+        "url": "https://app.notion.com/p/40fce6de608981738e8de0e210708b43?pvs=204"
+      }
+    },
+    "slide_count": 234,
+    "excel_filename": "Slovenia_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "e4db95d77ea5e0b4828e4ee4b964bcbb67dbca590f401ad82ae9b12a104a2eec",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Slovenia.html"
+  },
+  {
+    "country": "South Korea",
+    "slug": "South_Korea",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "d2aee026273bf73fd79cf8548ac00d1dfa31ac2406b6d8d9cea27a830e142cee",
+    "formats": {
+      "docs": {
+        "id": "1uWdppj2OmgPUy8SYA0qobUa6tqnFqjoyua7mft3r6Qg",
+        "url": "https://docs.google.com/document/d/1uWdppj2OmgPUy8SYA0qobUa6tqnFqjoyua7mft3r6Qg"
+      },
+      "sheets": {
+        "id": "13FENYudreH4zdmwnOlsld0URsOOuLngLHH6s20YmtMw",
+        "url": "https://docs.google.com/spreadsheets/d/13FENYudreH4zdmwnOlsld0URsOOuLngLHH6s20YmtMw"
+      },
+      "slides": {
+        "id": "1mx_cnh7y8Ni7N6_O__-EKFG4EPh5YmpdRa0RpLcNu4U",
+        "url": "https://docs.google.com/presentation/d/1mx_cnh7y8Ni7N6_O__-EKFG4EPh5YmpdRa0RpLcNu4U"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81bd-bddc-d35b126cd629",
+        "url": "https://app.notion.com/p/40fce6de608981bdbddcd35b126cd629?pvs=204"
+      }
+    },
+    "slide_count": 271,
+    "excel_filename": "South_Korea_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "894301405efc24c0f38156e72ff1dacae6fec6c47ac63fe1e7027b8042aba68a",
+    "live_html_url": "https://nbnayak88.github.io/payroll/South_Korea.html"
+  },
+  {
+    "country": "Spain",
+    "slug": "Spain",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "f69d41256bd3b43682fe95ee0998a259c8b2343f79c8ef26e6a36413ee7dc5f1",
+    "formats": {
+      "docs": {
+        "id": "1WPJa9X-HgKmjGV75ucs20uw9JFUQ6z9dpulHn7hqmQM",
+        "url": "https://docs.google.com/document/d/1WPJa9X-HgKmjGV75ucs20uw9JFUQ6z9dpulHn7hqmQM"
+      },
+      "sheets": {
+        "id": "1cOQi6tM1ZL2jpQhzBmZsbPO-iiSZy90sq8CGN2h28e0",
+        "url": "https://docs.google.com/spreadsheets/d/1cOQi6tM1ZL2jpQhzBmZsbPO-iiSZy90sq8CGN2h28e0"
+      },
+      "slides": {
+        "id": "1FtUBscuPGva7CgHqT6iUnrNg1lpD6Wn2aimNcNCRUGw",
+        "url": "https://docs.google.com/presentation/d/1FtUBscuPGva7CgHqT6iUnrNg1lpD6Wn2aimNcNCRUGw"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81e9-8ff1-dd6e6c5637ce",
+        "url": "https://app.notion.com/p/40fce6de608981e98ff1dd6e6c5637ce?pvs=204"
+      }
+    },
+    "slide_count": 235,
+    "excel_filename": "Spain_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "ac4e1b6bb89f362d245e9d4857ef8cdf93902d6640a8b90e868d777cc8c3f461",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Spain.html"
+  },
+  {
+    "country": "Sri Lanka",
+    "slug": "Sri_Lanka",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "b7abdcbaab776c878bc73941959a5577abd846ee9af4097e57964bf49891f4d3",
+    "formats": {
+      "docs": {
+        "id": "1BqHeBTSl-C67KNuw_YfyPIouCxqtyigYlCJwueyJBdo",
+        "url": "https://docs.google.com/document/d/1BqHeBTSl-C67KNuw_YfyPIouCxqtyigYlCJwueyJBdo"
+      },
+      "sheets": {
+        "id": "1bY9t2SyMnqZ24MY-_JP4jSSCGc-m-AiYicKGas4n79g",
+        "url": "https://docs.google.com/spreadsheets/d/1bY9t2SyMnqZ24MY-_JP4jSSCGc-m-AiYicKGas4n79g"
+      },
+      "slides": {
+        "id": "1rN0QNB6aqHW4T_EY4wKWxAFBx7IA-c8IKHMd-1HxM3g",
+        "url": "https://docs.google.com/presentation/d/1rN0QNB6aqHW4T_EY4wKWxAFBx7IA-c8IKHMd-1HxM3g"
+      },
+      "notion": {
+        "id": "40fce6de608981c08f5ee4acfb5c9b7c",
+        "url": "https://app.notion.com/p/40fce6de608981c08f5ee4acfb5c9b7c"
+      }
+    },
+    "slide_count": 275,
+    "excel_filename": "Sri_Lanka_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "4baf4854fdd88a90e9cc63fb9d76dbbd07502e08f7ccf56f9e8720f40887439e",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Sri_Lanka.html"
+  },
+  {
+    "country": "Suriname",
+    "slug": "Suriname",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "1a388ce34ebff51485d7d3ac9e730d8cfa8b57be9ca3fe9b3b3f3e6c08f1b6e9",
+    "formats": {
+      "docs": {
+        "id": "1fCvB1xU_tBWygKqcElzuXSp0PW6eKYEE214FtfaGylw",
+        "url": "https://docs.google.com/document/d/1fCvB1xU_tBWygKqcElzuXSp0PW6eKYEE214FtfaGylw"
+      },
+      "sheets": {
+        "id": "1qahi1YkMf9djMvKNIQ3HHOHau8ZMz1V_gXD2ehTk-Bk",
+        "url": "https://docs.google.com/spreadsheets/d/1qahi1YkMf9djMvKNIQ3HHOHau8ZMz1V_gXD2ehTk-Bk"
+      },
+      "slides": {
+        "id": "1ngoKcfgS5B5xoOuI23j4GSu2XkajFYvXGyLARvI81ms",
+        "url": "https://docs.google.com/presentation/d/1ngoKcfgS5B5xoOuI23j4GSu2XkajFYvXGyLARvI81ms"
+      },
+      "notion": {
+        "id": "40fce6de60898151b352e4438113388a",
+        "url": "https://app.notion.com/p/40fce6de60898151b352e4438113388a"
+      }
+    },
+    "slide_count": 270,
+    "excel_filename": "Suriname_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "06ee5d0bc35a94e742cd18120c25fd76fc4a941141e187026e8b81ad786be96f",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Suriname.html"
+  },
+  {
+    "country": "Sweden",
+    "slug": "Sweden",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "7d1e647c34cb51e0d062fa71c3f8fd9b8a9c28dd7ab8343107658c877eb6f0b6",
+    "formats": {
+      "docs": {
+        "id": "1jqHKzcB50SZ7gl_ad60GYZR2DnNOcMAdKM_MfHnJ4hk",
+        "url": "https://docs.google.com/document/d/1jqHKzcB50SZ7gl_ad60GYZR2DnNOcMAdKM_MfHnJ4hk"
+      },
+      "sheets": {
+        "id": "1iYIUFH-s_uqVoBxulsY51IHPEzOuECLYzxK6wHSFjSo",
+        "url": "https://docs.google.com/spreadsheets/d/1iYIUFH-s_uqVoBxulsY51IHPEzOuECLYzxK6wHSFjSo"
+      },
+      "slides": {
+        "id": "1EVypxNPFE_P4d3nXXjLhtB-heFZZ6cWHPhvCJwhJ0lI",
+        "url": "https://docs.google.com/presentation/d/1EVypxNPFE_P4d3nXXjLhtB-heFZZ6cWHPhvCJwhJ0lI"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81bf-93c4-f57d2356640e",
+        "url": "https://app.notion.com/p/40fce6de608981bf93c4f57d2356640e?pvs=204"
+      }
+    },
+    "slide_count": 238,
+    "excel_filename": "Sweden_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "d815a6a8aa1c41da97b48feb83d0d92fd6d8a45f78b8c51900a8d319076e904c",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Sweden.html"
+  },
+  {
+    "country": "Switzerland",
+    "slug": "Switzerland",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "b18c9b975ca1ea8139ce89381d5aa15ad07b550a4866da408330ffcda30ec444",
+    "formats": {
+      "docs": {
+        "id": "1GwUjd6ZROp42fLtYy7DzMtKiU8lyT82NTUvgh9nq8dY",
+        "url": "https://docs.google.com/document/d/1GwUjd6ZROp42fLtYy7DzMtKiU8lyT82NTUvgh9nq8dY"
+      },
+      "sheets": {
+        "id": "14ScQ-kbsrMLNe3Gh9OaODDdS9Pa7mZZJszwGB6jUQQ0",
+        "url": "https://docs.google.com/spreadsheets/d/14ScQ-kbsrMLNe3Gh9OaODDdS9Pa7mZZJszwGB6jUQQ0"
+      },
+      "slides": {
+        "id": "1b2ofcMaM9JBL2yb1D1U-PEmpno1-00SKmfviW5hhSxM",
+        "url": "https://docs.google.com/presentation/d/1b2ofcMaM9JBL2yb1D1U-PEmpno1-00SKmfviW5hhSxM"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81ba-bb03-cdaca4285f02",
+        "url": "https://app.notion.com/p/40fce6de608981babb03cdaca4285f02?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Switzerland_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "52399c22b05c190dac7e7ce6ee7cf94bc28fc34fb7117eb3ab461095e21d40e9",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Switzerland.html"
+  },
+  {
+    "country": "Taiwan",
+    "slug": "Taiwan",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "37dbd6e1adced1ec4f2f633e8f6724d0b43d29511960f527888d72a73ed5080a",
+    "formats": {
+      "docs": {
+        "id": "1KtU7iqjNWtU9QuzhxhQh3i0EVRSFvgXDZa5W_mGmgPE",
+        "url": "https://docs.google.com/document/d/1KtU7iqjNWtU9QuzhxhQh3i0EVRSFvgXDZa5W_mGmgPE"
+      },
+      "sheets": {
+        "id": "1jtmvTU3lsp4gTc0Vqq-7Vt8RLoMKtlj2L9uDKx0tTeU",
+        "url": "https://docs.google.com/spreadsheets/d/1jtmvTU3lsp4gTc0Vqq-7Vt8RLoMKtlj2L9uDKx0tTeU"
+      },
+      "slides": {
+        "id": "1pJOvBUFcOk6b6jP-_cAi9PJNN1pDacNq1BZVG8AjC64",
+        "url": "https://docs.google.com/presentation/d/1pJOvBUFcOk6b6jP-_cAi9PJNN1pDacNq1BZVG8AjC64"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8113-9371-da6ef676bb16",
+        "url": "https://app.notion.com/p/40fce6de608981139371da6ef676bb16?pvs=204"
+      }
+    },
+    "slide_count": 274,
+    "excel_filename": "Taiwan_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "b2a8efdb0b1df044e5d1131d0de821771e5b49789cb2afde2a47c2aa7615fcf1",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Taiwan.html"
+  },
+  {
+    "country": "Thailand",
+    "slug": "Thailand",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "db40c4b1b3e0f9af5bad4554687fc9d705d88c3899b85738d5e7ad8217412bf6",
+    "formats": {
+      "docs": {
+        "id": "1Pqxi5sw41E9fuq3XLL7im6nOOu3WAsDy5o5R4qpHLqQ",
+        "url": "https://docs.google.com/document/d/1Pqxi5sw41E9fuq3XLL7im6nOOu3WAsDy5o5R4qpHLqQ"
+      },
+      "sheets": {
+        "id": "1ZU5LLw_SootC6jTWWZjOj6fARo5D5pbb7OekoNhLRhw",
+        "url": "https://docs.google.com/spreadsheets/d/1ZU5LLw_SootC6jTWWZjOj6fARo5D5pbb7OekoNhLRhw"
+      },
+      "slides": {
+        "id": "1dMnCXhnRQa3OP5k5h4Wuh-0l1qhHSKbdEOvwgLZeK98",
+        "url": "https://docs.google.com/presentation/d/1dMnCXhnRQa3OP5k5h4Wuh-0l1qhHSKbdEOvwgLZeK98"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8144-91cb-d36df57669d1",
+        "url": "https://app.notion.com/p/40fce6de6089814491cbd36df57669d1?pvs=204"
+      }
+    },
+    "slide_count": 269,
+    "excel_filename": "Thailand_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "70bfbc3a85a67b92c0486eadc8e680798a576f8c7b810a89b90afe130d526ca8",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Thailand.html"
+  },
+  {
+    "country": "Turkey",
+    "slug": "Turkey",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "445fa52b000cb65883518462f8f6157b0b04010aa9c30f6e1056c5ba94a71e3b",
+    "formats": {
+      "docs": {
+        "id": "1ru5wCH2ZDAUa7SJ0yu8IWna7pYfwy2bXBmayAf8P1oc",
+        "url": "https://docs.google.com/document/d/1ru5wCH2ZDAUa7SJ0yu8IWna7pYfwy2bXBmayAf8P1oc"
+      },
+      "sheets": {
+        "id": "18xxuD6JYQCQ2Ryrdx_3IFWwH4070Ldt5NOyhPXl-HM8",
+        "url": "https://docs.google.com/spreadsheets/d/18xxuD6JYQCQ2Ryrdx_3IFWwH4070Ldt5NOyhPXl-HM8"
+      },
+      "slides": {
+        "id": "1eL9FTYpPK9BEe9sSZ9THOiNG1O4tCtZhebRR7ImZsDE",
+        "url": "https://docs.google.com/presentation/d/1eL9FTYpPK9BEe9sSZ9THOiNG1O4tCtZhebRR7ImZsDE"
+      },
+      "notion": {
+        "id": "40fce6de-6089-81ef-b8fc-d0199e2760b1",
+        "url": "https://app.notion.com/p/40fce6de608981efb8fcd0199e2760b1?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Turkey_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "c96c17f113be8ed2ee02fcec486ac99891b47df211b0df0203e64ede6f15c899",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Turkey.html"
+  },
+  {
+    "country": "Ukraine",
+    "slug": "Ukraine",
+    "sections": 44,
+    "tables": 52,
+    "source_sha256": "0c3c1057157750f208aead25fb54834c20c283e1c06a73b47252a1f8a34b41a9",
+    "formats": {
+      "docs": {
+        "id": "1V-RmJUbDnbg8c6tzpidz84hMkXkQjQuOIP9Wd_cJqUw",
+        "url": "https://docs.google.com/document/d/1V-RmJUbDnbg8c6tzpidz84hMkXkQjQuOIP9Wd_cJqUw"
+      },
+      "sheets": {
+        "id": "1anJaZSAHF9dDXMnov0cKpUSjwCajLF5xh_39S9lRxBw",
+        "url": "https://docs.google.com/spreadsheets/d/1anJaZSAHF9dDXMnov0cKpUSjwCajLF5xh_39S9lRxBw"
+      },
+      "slides": {
+        "id": "14s895HYiDAbOk3Y9v7FqUQoT_hhl-v05Q1WJD6EOXjc",
+        "url": "https://docs.google.com/presentation/d/14s895HYiDAbOk3Y9v7FqUQoT_hhl-v05Q1WJD6EOXjc"
+      },
+      "notion": {
+        "id": "40fce6de-6089-812a-83d2-ce3c6024be92",
+        "url": "https://app.notion.com/p/40fce6de6089812a83d2ce3c6024be92?pvs=204"
+      }
+    },
+    "slide_count": 236,
+    "excel_filename": "Ukraine_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "f08f14a8c0268a85edba8f25443883ddd9c753f8280774496910c695e110bcf2",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Ukraine.html"
+  },
+  {
+    "country": "United Arab Emirates",
+    "slug": "United_Arab_Emirates",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "2d297c39c1ef89dbf831eea49f85e7535a2a8b65daa760de63c50c8feba35582",
+    "formats": {
+      "docs": {
+        "id": "1ZeWT3qNbtFq2JaFUOTkKJdMuDVSXrhZsiMcPiID4bU8",
+        "url": "https://docs.google.com/document/d/1ZeWT3qNbtFq2JaFUOTkKJdMuDVSXrhZsiMcPiID4bU8"
+      },
+      "sheets": {
+        "id": "19fhruOVsYLZaDkyoVJGNDF_SClkbZHJdSbS1IBjoBdg",
+        "url": "https://docs.google.com/spreadsheets/d/19fhruOVsYLZaDkyoVJGNDF_SClkbZHJdSbS1IBjoBdg"
+      },
+      "slides": {
+        "id": "1B73ZN-knmaeURUB5zu6YuSkJvP_Euy2guvhHX1HFAJg",
+        "url": "https://docs.google.com/presentation/d/1B73ZN-knmaeURUB5zu6YuSkJvP_Euy2guvhHX1HFAJg"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8194-8426-d7f9d355be32",
+        "url": "https://app.notion.com/p/40fce6de608981948426d7f9d355be32?pvs=204"
+      }
+    },
+    "slide_count": 276,
+    "excel_filename": "United_Arab_Emirates_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "2a66208bac495000b1b050e4e27d37b322ae37d2e22c391ffafbe798315f02a3",
+    "live_html_url": "https://nbnayak88.github.io/payroll/United_Arab_Emirates.html"
+  },
+  {
+    "country": "United States",
+    "slug": "United_States",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "769ae56bbff217e8d35d50138e5fdae077c401ae8535697fd63257b71aec5c9b",
+    "formats": {
+      "docs": {
+        "id": "1gbQX8KkoHgBKqyEUYgiCRAbWTmQxY0DNIuB-9M9e9M8",
+        "url": "https://docs.google.com/document/d/1gbQX8KkoHgBKqyEUYgiCRAbWTmQxY0DNIuB-9M9e9M8"
+      },
+      "sheets": {
+        "id": "1X7V-FcpBDxaFDnYhdmXD3q1yyQjtJSPvOy_WWcF_TFE",
+        "url": "https://docs.google.com/spreadsheets/d/1X7V-FcpBDxaFDnYhdmXD3q1yyQjtJSPvOy_WWcF_TFE"
+      },
+      "slides": {
+        "id": "1eVllFciSbC12h6Md0tRXeAaj3QNP69irhRPMYi3tWgg",
+        "url": "https://docs.google.com/presentation/d/1eVllFciSbC12h6Md0tRXeAaj3QNP69irhRPMYi3tWgg"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8101-829a-fbc09b66c925",
+        "url": "https://app.notion.com/p/40fce6de60898101829afbc09b66c925?pvs=204"
+      }
+    },
+    "slide_count": 269,
+    "excel_filename": "United_States_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "947b9e50b7d35b12435bd0bc5c0308fc0ca710bc329a31053e7728f5cdfa4c13",
+    "live_html_url": "https://nbnayak88.github.io/payroll/United_States.html"
+  },
+  {
+    "country": "Uruguay",
+    "slug": "Uruguay",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "cb22ceb3dedf2356f164d641946e56cc756c633813160d544ce5f8a2e89b0252",
+    "formats": {
+      "docs": {
+        "id": "19X-mMCXP1bB946kcWT5Txen91arrTq48Gr6I2YvlycM",
+        "url": "https://docs.google.com/document/d/19X-mMCXP1bB946kcWT5Txen91arrTq48Gr6I2YvlycM"
+      },
+      "sheets": {
+        "id": "18fLqWNkN0alIrE4D4CClpJaSowI5vHDaE-xUQSCLkTI",
+        "url": "https://docs.google.com/spreadsheets/d/18fLqWNkN0alIrE4D4CClpJaSowI5vHDaE-xUQSCLkTI"
+      },
+      "slides": {
+        "id": "1Bt5p8Syu4Intl6b5DFHlsg01Du0KvQ2Zkl1NomNDgY0",
+        "url": "https://docs.google.com/presentation/d/1Bt5p8Syu4Intl6b5DFHlsg01Du0KvQ2Zkl1NomNDgY0"
+      },
+      "notion": {
+        "id": "40fce6de-6089-810b-873a-ee4ecf94fffc",
+        "url": "https://app.notion.com/p/40fce6de6089810b873aee4ecf94fffc?pvs=204"
+      }
+    },
+    "slide_count": 268,
+    "excel_filename": "Uruguay_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "bf0b523ab68c0e82e2c15fd043e450f8fbf1066bd0f0a3436ebc038f087edd8c",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Uruguay.html"
+  },
+  {
+    "country": "Venezuela",
+    "slug": "Venezuela",
+    "sections": 48,
+    "tables": 60,
+    "source_sha256": "88df3086295339c312d1295a8a078ca707e41565f14f6240fedb883c5ac956b8",
+    "formats": {
+      "docs": {
+        "id": "1SoljKXOlc1tueE1K1tJFL3Sj-kkmCklq9mARYqzTm2I",
+        "url": "https://docs.google.com/document/d/1SoljKXOlc1tueE1K1tJFL3Sj-kkmCklq9mARYqzTm2I"
+      },
+      "sheets": {
+        "id": "1flsPAYlOR8YPACWww5PsLAC1ZFVq7plKq8GAyeieWkE",
+        "url": "https://docs.google.com/spreadsheets/d/1flsPAYlOR8YPACWww5PsLAC1ZFVq7plKq8GAyeieWkE"
+      },
+      "slides": {
+        "id": "1p6nmBad1x6JvTFOgjLXZsVTpo_FGMATfp22edG41J6Q",
+        "url": "https://docs.google.com/presentation/d/1p6nmBad1x6JvTFOgjLXZsVTpo_FGMATfp22edG41J6Q"
+      },
+      "notion": {
+        "id": "40fce6de-6089-8197-8990-ec62fb39d51a",
+        "url": "https://app.notion.com/p/40fce6de608981978990ec62fb39d51a?pvs=204"
+      }
+    },
+    "slide_count": 269,
+    "excel_filename": "Venezuela_Payroll_Workbook_2026_2027.xlsx",
+    "excel_sha256": "cd54c36d78485c7fa11021d7d20b32d2bacbf1e0e54a4e9f250c40987b84ce69",
+    "live_html_url": "https://nbnayak88.github.io/payroll/Venezuela.html"
+  }
+]

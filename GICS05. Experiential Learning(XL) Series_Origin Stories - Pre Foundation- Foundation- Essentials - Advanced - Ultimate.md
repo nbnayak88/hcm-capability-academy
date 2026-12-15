@@ -1,0 +1,101 @@
+# GICS05 — Experiential Learning (XL) Series
+
+## OmniDaily Consumer Goods Ltd. · Consumer Staples
+
+**SuccessLabs Academy** · **IIL — Industry Immersion Lab**  
+**Mission:** Architecting Experiences for a Better World.  
+**Companion links updated:** 2 November 2026 IST
+
+Origin Story → Pre-Foundation → Foundation → Essentials → Advanced → Ultimate
+
+Start with an Origin Story below. Each is a **120-minute** learning experience with **one learner promise, one persona-led story, one build card and three tabletop tests**. The links in this table cover the Origin Story stage; later-level editions are not marked complete here.
+
+## HR01–HR12 learning resources
+
+| Code | Learning theme | GitHub | Google Docs | Google Slides | Google Sheets | Notion |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **HR01** | Workforce Foundations | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR01-AWF1-Architecting-Autonomous-Workforce-Foundations/05-HR01-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr01-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1FOJ1YwOWX0IQH_Z1We0N9JY1S44cGDhexfsofjAK0gA/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1KLDosHdnWw4HzmmKapbdSy-4XsqqyxaT9iYvh9CUNko/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1xGrCesWVCFsdhpEmXE_n9vog5VMvbqLHHR8hWx5tKd4/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de6089814789acdcd97750a638) |
+| **HR02** | Talent Acquisition — Recruiting & Onboarding | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR02-ATA2-Architecting-Autonomous-Talent-Acquisition/05-HR02-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr02-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1r4ufNb8XQ5xil6Rce8IV91pbPAjLwf-iAmARc_CBEUw/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1I9cHGj_UbRvGeN6IYYfaQKcawxKvGRzyRVEc9woEvcU/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/155UnSkJhi6ttzs74ZkOJ7lgG7uVOaq6eKMP3lofTZCM/edit?usp=drivesdk) | [HR02a + sprint](https://app.notion.com/p/3d0ce6de60898122912be3d12e47b322) · [HR02b](https://app.notion.com/p/3d0ce6de60898152a4a6fb5219749f17) |
+| **HR03** | High-Performance Organizations | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR03-APH3-Architecting-High-Performance-Organizations/05-HR03-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr03-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1aBAYli5DFzFT21K0kMD2KjF7JpEdrZm_V0PUxzUjKKs/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1IJrzlYn7gTq79XKWF5F5MuN1C5NCWmftvvi4sdAFJZk/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1QSY3HLNeYptOHNK4L8gblHkElr-qw5H22gJJJird83k/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de6089819a9d9bdef0108da732) |
+| **HR04** | Growth & Leadership | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR04-AGL4-Architecting-Growth-Leadership/05-HR04-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr04-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1RIc3_On0WzmPvNWVIKxsmmGd5IPQ1K9B0AIJiLNmta0/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1iHOehmwWl7YSB7Ecfo_1QVSOVPUOsc4Z2yaZdA7MmGk/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1jtIp_fHQwRyTI1wVKzDA1vfYzGtrOrNPKM1AofQ_toY/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de608981ed99f3d64abfb5af02) |
+| **HR05** | Rewards & Performance Excellence | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR05-ARP5-Architecting-Rewards-Performance-Excellence/05-HR05-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr05-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1j70ctm-aqYzBOZYnCRuqIsIaraUdFiq0HA-yGH0l2hg/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1rHh7OsnvjXegH9PO0XTYuQ1RO0bA5i9C5Q6Wa9m1bwo/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1O5TJYYYUazug1LlZPRwv0aGPPDbP4ZHKrEBQMDkNRWs/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de608981e786e4d3aab23e24a7) |
+| **HR06** | Continuous Learning & Mobility | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR06-ALM6-Architecting-Continuous-Learning-Mobility/05-HR06-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr06-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1IrASOWeqGjyi_qvowwxMJgKy6SDIuikjz8eu6BHutRc/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1sgdhDmDHnRcor9ONaFZ8tOZZ-UyrrPm5SXU9V_byMKI/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1flTtAypCpg5DavMOeVenGnEzn1f2jCvdHA6hrmiirX8/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de608981c6b44ecff5c12c0ab4) |
+| **HR07** | Autonomous Payroll Enterprises | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR07-APE7-Architecting-Autonomous-Payroll-Enterprises/05-HR07-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr07-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1zuNjTkyOhrA5XVsAnerSEU_7UJhr1rBbPWrqn3cMvnU/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1UvJCCgxky8ufeD2W6t3scE_wbf8be0PUAOoueWbqj4w/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1YqnigS5Ljv3Jq2RbO3WudL4jL46wx1FsrLHxFsgSpN0/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de60898195b942c81b7f9fee0c) |
+| **HR08** | Workforce Time & Operations | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR08-AWT8-Architecting-Workforce-Time-Operations/05-HR08-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr08-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1hpJQ_hNrAt9c5PmApYdWi8dlot1SRmlX_Lf_VrA5Tz0/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1f4yJLp7HAi7WEHL3sgCD3cMRmj93hCYJIW6izQeXrJ4/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1k-TZfvs1WVUpNHaKlGTiX7uwHPP2Xo1oW8o8N9iiy9g/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de608981719dd9d9a3c5bdaf58) |
+| **HR09** | Workforce Intelligence | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR09-AWI9-Architecting-Workforce-Intelligence/05-HR09-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr09-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1mUweUcS1cUWtvv-pRPy7He-Un-VZNCl7YiqgHZFupsY/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1JaFOZc8vu0opEwcpY6fp6gQX34e5kNAVMmoCere_9_Y/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/18l5DTAFXO0ZNyPCqK9CLYKDpwpdXfWqt4y3ZM9OUYHA/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de60898114b76cc7597a79d932) |
+| **HR10** | Digital Employee Experience | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR10-ADX0-Architecting-Digital-Employee-Experience/05-HR10-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr10-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1i-zxEIl4WCGU93SnFonFPXywO648-lLq8HjvXxYnh6E/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1Q5zK0Ip_ERyhwAR5E6H2cetgXu_M4akzPCVjiKmeGLA/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/15oe7H45XY8v1IEhcLvsYnXUw24wj9Wceeih0jR7hhtg/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de60898140b833ceffb836b430) |
+| **HR11** | AI-Powered HR Enterprises | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR11-AAI1-Architecting-AI-Powered-HR-Enterprises/05-HR11-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr11-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/1u79y1qnWtvVAxu86C7hJ7UyDmdQSS6Ib_3-3otiHdCI/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1m7mhhk1gnl1XUz3RemRPG9C2v9gEaljZ8sjzxALcDYU/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1rIPF2ic0tP9MRX_t5301DED6i2Q62P-19mK213KxE7I/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de60898198ad1acc7791ea145a) |
+| **HR12** | Connected HR Enterprises | [Sprint](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR12-AIG2-Architecting-Connected-HR-Enterprises/05-HR12-CS-consumer-staples/0-The-Origin-Story/sprint/consumer-staples-hr12-origin-evolution-sprint.md) | [Read](https://docs.google.com/document/d/176QJLgXjSxyglZxYUVzkBnrZRIDoFcLxnatlDZYVOjM/edit?usp=drivesdk) | [Present](https://docs.google.com/presentation/d/1zp8x9qgasvMMfivZ237_nnsLlqlj3dB0rBpkI_bnksM/edit?usp=drivesdk) | [Practice](https://docs.google.com/spreadsheets/d/1gu03BXYGDx9WW7aQXa6xH_8kS2b5kJh5XwV9EEfKzMk/edit?usp=drivesdk) | [Read](https://app.notion.com/p/3d0ce6de608981dea3c0d53724530c8c) |
+
+**How to use:** Read the story in GitHub, Google Docs or Notion. Use Google Slides to facilitate the session, and Google Sheets to complete the decision card and record the three tests.
+
+**Available for all twelve themes:** matching sprint text, a native Google Doc, an existing Notion edition, a 12-slide teaching deck and a native Google Sheets practice workbook. The workbook contains a **Build card** tab and a **Tabletop tests** tab. Learner input cells start blank; test review outcomes start as **Not run**.
+
+[Open the OmniDaily Origin Stories folder in Google Drive](https://drive.google.com/drive/folders/1CThqtDP4gONO6ExRiP6fGkxZ5ItXoj6M)
+
+## Publication and access notes
+
+- Original GitHub, Google Docs and Notion links are retained, including both HR02a Recruiting and HR02b Onboarding source pages. HR02 remains one combined 120-minute theme.
+- On 2 November 2026 IST, twelve new native Google Slides decks and twelve native Google Sheets workbooks were created from the existing GICS05 sprint sources and saved in the OmniDaily folder. Deck and workbook content was read back through the connected tools. Local layout and calculation checks were completed before import.
+- Slides summarize the Origin Story for facilitation; the original sprint contains the full source boundaries, traceability and architectural references. Each deck retains its source sprint in speaker notes.
+- Google Sheets includes a formula for the proportion of the nine completed card fields and a test-record status that exposes missing response/evidence. These describe learner records, not operational performance. Publication does not execute a tabletop test.
+- Existing sharing settings are preserved. Saving and linking files does not establish public student access, automatic synchronization, certification, compliance or achieved enterprise outcomes.
+
+<details>
+<summary>Preserved source, publication and verification records</summary>
+
+## Scope and unresolved request wording
+
+This index targets GICS05 Consumer Staples / OmniDaily, supported by the existing enterprise hub. Earlier edition routing notes recorded GICS04/Consumer Discretionary and Industrials wording. The current instruction explicitly confirms GICS05 Consumer Staples; Industrials is a reference context, not the target sector. Those earlier notes remain historical provenance, not unresolved sector identity. No GICS03/04 source is relabelled or overwritten. The supplied materials-origin-stories.md is GICS02; the actual industrials-origin-stories.md supplies a learning-pattern reference. These references do not supply OmniDaily enterprise facts.
+
+## Preserved supporting material
+
+[Enterprise hub](https://app.notion.com/p/28a329356ea6481dafbcc579c2463add) · [Enterprise GitHub case](https://github.com/nbnayak88/successlabs-case-studies/tree/main/05-consumer-staples/omnidaily-consumer-goods-ltd) · [Workforce blueprint](https://github.com/nbnayak88/successlabs-case-studies/blob/main/05-consumer-staples/omnidaily-consumer-goods-ltd/derived-streams/01-workforce.md) · [Personas](https://github.com/nbnayak88/successlabs-case-studies/blob/main/05-consumer-staples/omnidaily-consumer-goods-ltd/personas/persona-cards.md) · [Source gaps](https://github.com/nbnayak88/successlabs-case-studies/blob/main/05-consumer-staples/omnidaily-consumer-goods-ltd/references/source-and-assumptions.md)
+
+[HR02a Recruiting supporting source](https://app.notion.com/p/3d0ce6de60898122912be3d12e47b322) and [HR02b Onboarding supporting source](https://app.notion.com/p/3d0ce6de60898152a4a6fb5219749f17) retain separate page identities. The combined HR02 matching edition is on HR02a, with reciprocal source navigation from the combined edition and HR02b. One 120-minute theme covers both.
+
+All original HR case text and enterprise research remain preserved outside the added Origin Story edition. HR13 transformation blueprint remains supporting material and is outside the twelve-theme scope. Existing ODG-Mxx, ODG-Pxx and HUB-ORIGIN-HRxx-CS-sprint IDs are retained; ODG-TOS-HRxx IDs are explicitly new educational additions. Detailed case-level requirement/ADR/test registers were not found in the reviewed HR sources; the new cards trace to actual scope mandates and existing enterprise anchors without inventing earlier IDs.
+
+## Verification and evidence boundaries
+
+Discovery searched Drive for OmniDaily, GICS05, Staples and native HR01 companions; no matching OmniDaily documents were found. New native Google Docs contain a dedicated Origin Story tab; no existing detailed document was overwritten. Existing Notion page identities and case bodies are retained. GitHub planning references now link completed editions while preserving their stable IDs. Deeper Pre-Foundation and implementation material is not rewritten as an Origin Story sprint.
+
+HR01: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR02: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. HR02b navigation and retained Onboarding content also read back. Planning README readback matched.
+
+HR03: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR04: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR05: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR06: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR07: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR08: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR09: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR10: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR11: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+HR12: GitHub full source matched exactly; native Google Doc text matched the complete authored text and its named Origin Story tab; Notion learner paragraphs and preserved original case text were read back with platform escaping normalized. Planning README readback matched.
+
+Each historical timeline uses closed 1970–1984, 1985–1994, 1995–2004, 2005–2014 and 2015–2025 windows; adoption overlaps. Separate Assist/Connect/Adapt 2026–2050 scenarios are not predictions, deployments, guaranteed capabilities or roadmaps. Source enterprise targets, financial ambiguities and vendor proposals remain unvalidated; no silent reconciliation is implied.
+
+Saved-content verification proves publication fidelity only. It does not prove automatic synchronization, public student access, successful copying, executed tabletop tests, compliance, certification or operational outcomes. Proposed tests and evidence slots remain unexecuted/unfilled.
+
+## Final companion audit
+
+All twelve editions contain exactly three tabletop-test headings and all eight required historical/scenario windows. Each Notion edition contains its matching GitHub and native Google Doc links; all companion links appear in this index. Native Google Docs metadata confirmed all twelve document MIME types and the intended destination folder, with shared=false / not_shared. Student public access has therefore not been established and no permissions were changed. The enterprise Notion hub now links this index; its original research paragraphs were read back and preserved.
+
+## Current-request revalidation — 31 October 2026 IST
+
+The existing HR01–HR12 editions were discovered rather than duplicated, then read sequentially across GitHub, native Google Docs and the existing Notion pages. For all twelve, every non-link learner paragraph matched across the three platforms after heading/whitespace and Notion escaping normalization. Each GitHub edition has exactly three ODG-TOS tabletop-test headings and all five closed historical windows plus the three separate AI scenario windows. The preserved supporting-case section is present on every Notion edition. HR02b was separately fetched: its Onboarding content and navigation to the combined HR02 edition remain present. The enterprise hub links this common index.
+
+No learner-content discrepancy requiring a rewrite was identified by this readback. No duplicate sprint, Notion page or Google Doc was created. This is a saved-content revalidation, not a new execution of the proposed tabletop tests, proof of operational results, public access or automatic synchronization. Later-level Pre-Foundation through Ultimate editions are not claimed complete by this Origin Story audit.
+
+</details>

@@ -1,0 +1,24 @@
+# Architecting AI-Powered HR Enterprises — Utilities Sector — SuperClass
+
+**Pathway ID:** `PATH-HR11-UT-Essentials-SuperClass`  
+**Catalog Index:** 4784  
+**Unit ID:** HR11-UT  
+**Academy:** Human Resources Academy (HR)  
+**Series:** HR11  
+**GICS Sector:** Utilities (UT)  
+**Curriculum Tier:** Essentials (Level 3)  
+**Learning Format:** SuperClass  
+**Duration:** 1-2 days  
+**Township Occupancy:** Available
+
+## Learning objective
+Implement a governed AI-assisted HR workflow with a named decision, owner, evidence and human review, with AI assistance bounded by human review. Applied via SuperClass mode for Utilities.
+
+## Student output
+Holistic executive capability immersion for AI-assisted HR
+
+## Architecture-first learning principle
+Teach sector and domain architecture through business outcomes, capabilities, value streams, information, governance, integration, and evidence. Product and vendor technologies are optional implementation examples. Reference applicable TOGAF, BIZBOK, BABOK, DAMA-DMBOK, APQC, GICS and other international frameworks.
+
+## Publication note
+This is a HUB catalog record, **not proof that a course is live or purchasable**. Township occupancy is not publication status. Allocated member names are intentionally excluded from the public repository for privacy.
