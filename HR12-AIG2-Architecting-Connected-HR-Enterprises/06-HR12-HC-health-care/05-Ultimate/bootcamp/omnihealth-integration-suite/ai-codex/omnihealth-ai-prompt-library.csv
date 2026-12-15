@@ -1,0 +1,146 @@
+﻿Prompt ID,Category,Title,Prompt,Human check
+PRM-OHS-IR-01,Lifecycle stage,Discover and own,"You are an integration architect. For the stage 'Discover and own', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-02,Lifecycle stage,Design the contract,"You are an integration architect. For the stage 'Design the contract', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-03,Lifecycle stage,Design the flow,"You are an integration architect. For the stage 'Design the flow', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-04,Lifecycle stage,Secure,"You are an integration architect. For the stage 'Secure', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-05,Lifecycle stage,Process,"You are an integration architect. For the stage 'Process', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-06,Lifecycle stage,Confirm,"You are an integration architect. For the stage 'Confirm', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-07,Lifecycle stage,Recover,"You are an integration architect. For the stage 'Recover', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-08,Lifecycle stage,Operate,"You are an integration architect. For the stage 'Operate', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-09,Lifecycle stage,Prepare for failure,"You are an integration architect. For the stage 'Prepare for failure', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-10,Lifecycle stage,Release and change,"You are an integration architect. For the stage 'Release and change', review the interface I name from the OmniHealth Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which interface first.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-11,SAP Activate,Discover,"Plan the Discover phase for the connected HR integration programme. Scope: Incident facts, interface inventory, authentication and middleware inventory. Exit gate: Sponsor accepts scope and owners. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-12,SAP Activate,Prepare,"Plan the Prepare phase for the connected HR integration programme. Scope: Governance, tenants, connectivity, naming and logging standards. Exit gate: Environments and access ready. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-13,SAP Activate,Explore,"Plan the Explore phase for the connected HR integration programme. Scope: Fit-gap, canonical event, contracts, decision records. Exit gate: Requirements baseline signed. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-14,SAP Activate,Realize,"Plan the Realize phase for the connected HR integration programme. Scope: Wave 1 leaver and pay flows, error queue, reconciliation, tests. Exit gate: Exit criteria and security review met. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-15,SAP Activate,Deploy,"Plan the Deploy phase for the connected HR integration programme. Scope: Parallel run, runbooks, fallback rehearsal, cut-over. Exit gate: Go or no-go by the owners. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-16,SAP Activate,Run,"Plan the Run phase for the connected HR integration programme. Scope: Monitoring, reconciliation, release regression, retirement of old paths. Exit gate: Monthly service and risk review. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-17,Template,Interface specification,"Write a one-page interface specification for the interface I name: source, receiver, pattern, latest time, data contract, idempotency, errors, acknowledgement and reconciliation.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-18,Template,Decision record,"Write an architecture decision record for the choice I describe, with two alternatives, consequences and what would make us revisit it.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-19,Template,Test design,"From the requirement I paste, write positive and negative test steps. Do not write expected results until I have written mine.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-20,Template,Incident review,"Take the incident notes I paste and produce a timeline, the missing evidence and the control that should have caught it. Do not assign blame.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-21,Agent instruction,Failure triage assistant,"Act as the Failure triage assistant (L1 Assist). When: A message enters an error queue. You may: Classify the cause and propose a next step. You must never: Replay, edit payloads, close items. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-22,Agent evaluation,Failure triage assistant,"Design an evaluation for the Failure triage assistant. Method: Sample classified failures against human judgement. Key risk: a confident wrong cause delays an access removal. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-23,Agent instruction,Ended-access watch,"Act as the Ended-access watch (L2 Recommend). When: A leaver has no access confirmation near the deadline. You may: Alert the owner with the evidence. You must never: Disable or enable any access right or account. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-24,Agent evaluation,Ended-access watch,"Design an evaluation for the Ended-access watch. Method: Seeded missing confirmations are all flagged. Key risk: alert fatigue hides a real case. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-25,Agent instruction,Reconciliation break explainer,"Act as the Reconciliation break explainer (L1 Assist). When: Reconciliation lists breaks. You may: Group breaks and suggest likely causes. You must never: Correct records in any system. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-26,Agent evaluation,Reconciliation break explainer,"Design an evaluation for the Reconciliation break explainer. Method: Reviewer agreement on grouped causes. Key risk: a systematic break looks like one-off noise. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-27,Agent instruction,Contract impact analyst,"Act as the Contract impact analyst (L1 Assist). When: A schema or code change is proposed. You may: List affected mappings, flows and tests. You must never: Change a contract or deploy. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-28,Agent evaluation,Contract impact analyst,"Design an evaluation for the Contract impact analyst. Method: Known changes find all affected artefacts. Key risk: a missed consumer breaks silently. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-29,Agent instruction,Mapping drafting assistant,"Act as the Mapping drafting assistant (L1 Assist). When: A new field or code list arrives. You may: Draft mappings with a confidence note. You must never: Publish mappings. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-30,Agent evaluation,Mapping drafting assistant,"Design an evaluation for the Mapping drafting assistant. Method: Developer correction rate on drafts. Key risk: a plausible but wrong code mapping. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-31,Agent instruction,Test case drafter,"Act as the Test case drafter (L1 Assist). When: A requirement or flow changes. You may: Draft test steps linked to the requirement. You must never: Record results or sign off. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-32,Agent evaluation,Test case drafter,"Design an evaluation for the Test case drafter. Method: Coverage and reviewer rejection rate. Key risk: only happy paths are drafted. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-33,Agent instruction,Migration assessment assistant,"Act as the Migration assessment assistant (L2 Recommend). When: A Process Orchestration flow is assessed. You may: Summarise logic and flag redesign points. You must never: Convert and release without review. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-34,Agent evaluation,Migration assessment assistant,"Design an evaluation for the Migration assessment assistant. Method: Compare with expert assessment on a sample. Key risk: hidden logic is missed. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-35,Agent instruction,Authentication inventory checker,"Act as the Authentication inventory checker (L2 Recommend). When: Weekly scan of connections. You may: List connections still using weak or expiring credentials. You must never: Rotate or delete credentials. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-36,Agent evaluation,Authentication inventory checker,"Design an evaluation for the Authentication inventory checker. Method: Seeded connections are found. Key risk: an unscanned runtime is assumed safe. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-37,Agent instruction,Credential expiry planner,"Act as the Credential expiry planner (L2 Recommend). When: A registration or mandatory competency nears expiry. You may: Remind, propose training slots and flag rota risk. You must never: Grant or assume any clinical privilege or change a rota. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-38,Agent evaluation,Credential expiry planner,"Design an evaluation for the Credential expiry planner. Method: Planner acceptance rate. Key risk: a missing record reads as compliant. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-39,Agent instruction,Data minimisation reviewer,"Act as the Data minimisation reviewer (L1 Assist). When: A payload or field is added. You may: Flag fields without a stated purpose. You must never: Approve a transfer. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-40,Agent evaluation,Data minimisation reviewer,"Design an evaluation for the Data minimisation reviewer. Method: Seeded excess fields are flagged. Key risk: free text carries sensitive data. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-41,Agent instruction,Incident summary writer,"Act as the Incident summary writer (L1 Assist). When: An incident is declared. You may: Draft a timeline from logs with citations. You must never: Assign blame or send externally. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-42,Agent evaluation,Incident summary writer,"Design an evaluation for the Incident summary writer. Method: Timeline checked against logs. Key risk: a gap in logs is filled by guesswork. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-43,Agent instruction,Runbook guide,"Act as the Runbook guide (L1 Assist). When: An operator asks how to recover. You may: Show the approved runbook step and its checks. You must never: Execute steps or override checks. Show your evidence and say when you are unsure.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-44,Agent evaluation,Runbook guide,"Design an evaluation for the Runbook guide. Method: Answers match the current runbook. Key risk: an old runbook version is followed. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-45,Talent,Role map,"Map the integration roles in this case to the skills they need and the evidence that shows each skill.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-46,Talent,Interview practice,"Interview me for the integration role I name, one question at a time, using this case. Give feedback after each answer.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-47,Talent,Study plan,"Build a study plan from my current level to the next, using only resources I can verify.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OHS-IR-48,Talent,Portfolio evidence,"Help me turn work I did on this case into portfolio evidence without overstating what was synthetic.
+
+Context: OmniHealth Systems Connected HR Integration (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+NOTE,SAP dates,"According to SAP, as checked on 4 December 2026: SuccessFactors API Basic Authentication is scheduled for deletion on 12 November 2027. Process Orchestration 7.5 mainstream maintenance ends in 2027, with optional extended maintenance to 2030. SAP may change these dates, so check its latest notices. https://help.sap.com/docs/successfactors-release-information/8e0d540f96474717bbf18df51e54e522/fcc05a902b4140e585d968c2fe4a96bc.html https://learning.sap.com/courses/sap-process-orchestration-to-sap-integration-suite-migration/understanding-the-rationale-for-a-migration"

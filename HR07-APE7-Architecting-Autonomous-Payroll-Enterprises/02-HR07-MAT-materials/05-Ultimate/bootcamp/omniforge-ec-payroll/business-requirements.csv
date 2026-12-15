@@ -1,0 +1,51 @@
+﻿ID,Workstream,Owner,Topic,Business requirement,Acceptance evidence,Test
+ECP-001,Scope,Payroll sponsor,Employer coverage,"Approve an employer-by-employer scope register with payroll engine, pay frequency and accountable local owner",Every pilot employer has a signed inclusion decision,T-ECP-001
+ECP-002,Scope,Country payroll lead,Localization,Verify delivered country scope and legal employer obligations before accepting a wave,"Country owner records release, source and gaps",T-ECP-002
+ECP-003,Scope,HR operations,Hire handoff,Receive a completed hire with effective date and legal employer before establishing payroll readiness,An accepted offer alone does not enter payroll,T-ECP-003
+ECP-004,Scope,Payroll architect,Ownership,Assign an authoritative system and steward to each payroll-critical field,Conflicts route to the named steward,T-ECP-004
+ECP-005,Scope,Payroll operations,Calendar,"Publish collection cutoff, calculation, finance approval, funding and value dates per payroll area",A late entry has a named decision owner,T-ECP-005
+ECP-006,EC data,EC lead,Identity,Reconcile person and employment IDs across EC and ECP,Rehire does not accidentally create a second payable employment,T-ECP-006
+ECP-007,EC data,EC lead,Company transfer,Validate effective-dated company changes and worker assignment to the target payroll area,Origin departure and target start appear once each,T-ECP-007
+ECP-008,EC data,HR operations,Bank data,"Validate approved, effective payment instructions before release",Missing or unapproved details prevent payment release for affected employees,T-ECP-008
+ECP-009,EC data,Compensation lead,Recurring pay,Map recurring components to controlled wage types with validity dates,Base pay and shift premiums trace to approved inputs,T-ECP-009
+ECP-010,EC data,Payroll operations,One-time pay,Detect repeat submissions using source event identity and payroll period,Resubmission produces one payable amount,T-ECP-010
+ECP-011,Integration,Integration engineer,PTP connectivity,"Prove approved endpoint, appropriate authentication and successful test connection",Connection evidence excludes credentials,T-ECP-011
+ECP-012,Integration,Integration engineer,Master data confirmation,Match EC replication scope to ECP processing and confirmation in Data Replication Monitor,Each selected record has a reconciled outcome,T-ECP-012
+ECP-013,Integration,Basis engineer,Disabled API setup,"Triage disabled Employee Master Data API by recording screen state, target release, authorizations and prerequisites",Validated cause or a complete escalation record is attached,T-ECP-013
+ECP-014,Integration,Integration engineer,Replay,Reprocess a corrected failed employee record with a tracked retry and duplicate checks,A single corrected payroll-relevant result remains after retry,T-ECP-014
+ECP-015,Integration,Security lead,Certificate expiry,"Assign certificate ownership, rotation rehearsal and expiry monitoring",Rotation rehearsal preserves processing and confirmations,T-ECP-015
+ECP-016,Time,Time lead,Overtime,Replicate only approved overtime from the agreed source and cutoff,Unapproved overtime is excluded and listed for follow-up,T-ECP-016
+ECP-017,Time,Time lead,Shift boundaries,Preserve cross-midnight shift allocation under the plant calendar and time zone policy,No hours are lost or counted twice,T-ECP-017
+ECP-018,Time,Time lead,Absence correction,Send approved retroactive absence changes through the designated integration,Affected periods and expected deltas are traceable,T-ECP-018
+ECP-019,Time,Plant supervisor,Missing time,"Flag missing shift files by plant, date and population",Payroll sees the missing population before release,T-ECP-019
+ECP-020,Time,Time lead,Shutdown allowance,Map eligibility for an approved shutdown shift allowance,Eligible night shift earns the allowance once,T-ECP-020
+ECP-021,Calculation,Payroll configuration lead,Proration,Document and validate the rule for a mid-period hire or pay change,Expected proration matches approved local case design,T-ECP-021
+ECP-022,Calculation,Payroll configuration lead,Retro pay,Reconcile retro differences by origin period and settlement period,"Original, recalculated and settlement amounts are visible",T-ECP-022
+ECP-023,Calculation,Payroll operations,Off-cycle,"Approve reason, population, payment date and accounting treatment for an off-cycle run",Regular-cycle settlement does not repeat the payment,T-ECP-023
+ECP-024,Calculation,Payroll operations,Termination,"Reconcile last payable period, pending time, final deductions and evidence of approval",Final pay and subsequent exclusion follow approved policy,T-ECP-024
+ECP-025,Calculation,Payroll operations,Control record,Confirm PA03 status and authorized correction window before replaying past or current changes,No unauthorized change or manual status workaround is required,T-ECP-025
+ECP-026,Assurance,PCC lead,Validation alerts,"Assign alert owner, evidence, due time and escalation for each critical validation",No unresolved critical validation at the release gate,T-ECP-026
+ECP-027,Assurance,Payroll QA,Baseline comparability,"Freeze legacy and target input snapshots and compare the same population, dates and components",Baseline exclusions and population deltas are signed,T-ECP-027
+ECP-028,Assurance,Payroll QA,Net pay variance,Compare each employee and currency against a ratified tolerance and approval policy,Every out-of-tolerance row has a decision with evidence,T-ECP-028
+ECP-029,Assurance,Payroll QA,Offsetting variance,Compare individual variance and aggregate absolute variance before accepting a net total,Equal and opposite employee errors remain visible,T-ECP-029
+ECP-030,Assurance,Payroll QA,Negative net,Route negative net results for payroll and country-owner review,No automatic payment or silent clearance,T-ECP-030
+ECP-031,Finance,Finance controller,Posting balance,Reconcile wage-type postings and accounting debits and credits by company and currency,No unexplained balance or unmapped account,T-ECP-031
+ECP-032,Finance,Finance controller,Cost distribution,Validate effective-dated cost center and split allocations,Each split sums to 100% and ties to the posting totals,T-ECP-032
+ECP-033,Finance,Treasury lead,Payment batch,Compare approved net-to-pay count and totals to the outbound payment instruction,Treasury independently signs the control total,T-ECP-033
+ECP-034,Finance,Treasury lead,Bank rejection,Track bank acknowledgements and rejects through correction and controlled reissue,Previously accepted instructions are not reissued,T-ECP-034
+ECP-035,Finance,Finance controller,Posting reversal,Link a posting reversal to the original and reconcile the corrected posting,One valid final posting remains for the approved run,T-ECP-035
+ECP-036,Security,Security lead,Segregation of duties,"Separate payroll preparation, exception approval and payment release",An operator cannot approve and release their own run,T-ECP-036
+ECP-037,Security,Privacy lead,Training data,Use synthetic data in bootcamp exports and redact operational evidence copied to cases,"No live salary, bank or employee IDs in public copies",T-ECP-037
+ECP-038,Security,Security lead,Access boundaries,Restrict payroll visibility by authorized employer and job responsibility,A cross-employer viewer test fails access as designed,T-ECP-038
+ECP-039,Security,Audit lead,Evidence history,"Record run ID, actor, timestamp, decisions and approved scope of access",Independent reviewer reconstructs the gate decision,T-ECP-039
+ECP-040,Security,Payroll operations,Payslips,Prove only the correct employee and authorized support role can preview a synthetic statement,Cross-person access is denied,T-ECP-040
+ECP-041,Transition,Migration lead,Balances,Reconcile opening balances and year-to-date values with signed legacy extracts,Differences traced to approved adjustments,T-ECP-041
+ECP-042,Transition,Data lead,Mapping completeness,"Validate payroll area, cost center and wage type mapping before load",Invalid rows are quarantined with source references,T-ECP-042
+ECP-043,Transition,Cutover lead,Freeze and delta,"Rehearse freeze, final delta, confirmation and controlled exception handling",No population omitted between snapshot and final delta,T-ECP-043
+ECP-044,Transition,Cutover lead,Fallback,Define decision time and executable fallback before bank transmission,Fallback owner demonstrates duplicate payment prevention,T-ECP-044
+ECP-045,Transition,Change lead,Operational readiness,"Train local payroll teams on exceptions, escalation and evidence capture",Operators perform the tabletop without facilitator intervention,T-ECP-045
+ECP-046,Run,Service lead,Hypercare,"Review counts, queue aging, exceptions and decisions at agreed cadence",Every unresolved exception has an owner and next checkpoint,T-ECP-046
+ECP-047,Run,Service lead,Recovery,Rehearse recovery within agreed service targets and verify post-recovery totals,Recovery does not duplicate a posting or payment,T-ECP-047
+ECP-048,Run,Payroll sponsor,Exit criteria,Review first-cycle evidence and approve transition to steady state,"Support accepts the backlog, ownership and monitoring",T-ECP-048
+ECP-049,Run,Country payroll lead,Release change,Assess payroll release or localization changes with targeted regression,Local owner signs impact and regression scope,T-ECP-049
+ECP-050,Run,Service lead,Incident learning,"Capture root cause, corrective action and recurrence test after closure",Known-error entry links incident and regression proof,T-ECP-050

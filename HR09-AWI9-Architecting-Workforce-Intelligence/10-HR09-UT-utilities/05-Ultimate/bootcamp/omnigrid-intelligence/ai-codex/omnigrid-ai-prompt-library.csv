@@ -1,0 +1,134 @@
+﻿Prompt ID,Category,Title,Prompt,Human check
+PRM-OGU-WI-01,Lifecycle stage,Define and own,"You are a SuccessFactors reporting and workforce intelligence application architect. For the stage 'Define and own', review the design area I name from the OmniGrid Utilities catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-02,Lifecycle stage,Design the structure,"You are a SuccessFactors reporting and workforce intelligence application architect. For the stage 'Design the structure', review the design area I name from the OmniGrid Utilities catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-03,Lifecycle stage,Configure,"You are a SuccessFactors reporting and workforce intelligence application architect. For the stage 'Configure', review the design area I name from the OmniGrid Utilities catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-04,Lifecycle stage,Protect,"You are a SuccessFactors reporting and workforce intelligence application architect. For the stage 'Protect', review the design area I name from the OmniGrid Utilities catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-05,Lifecycle stage,Prove,"You are a SuccessFactors reporting and workforce intelligence application architect. For the stage 'Prove', review the design area I name from the OmniGrid Utilities catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-06,Lifecycle stage,Operate,"You are a SuccessFactors reporting and workforce intelligence application architect. For the stage 'Operate', review the design area I name from the OmniGrid Utilities catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-07,SAP Activate,Discover,"Plan the Discover phase for the workforce intelligence programme. Scope: Decisions, definitions, reports in use, sources, subscription and baselines. Exit gate: Sponsor accepts decision scope and owners. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-08,SAP Activate,Prepare,"Plan the Prepare phase for the workforce intelligence programme. Scope: Governance, metric stewards, privacy assessment, consultation, tenants and test data. Exit gate: Environments and access ready. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-09,SAP Activate,Explore,"Plan the Explore phase for the workforce intelligence programme. Scope: Fit-to-standard, metric dictionary, populations, access, cohort rules and migration. Exit gate: Definitions and access design signed. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-10,SAP Activate,Realize,"Plan the Realize phase for the workforce intelligence programme. Scope: Story reports, permissions, data products if licensed, reconciliation, migration and testing. Exit gate: Totals and access cases accepted. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-11,SAP Activate,Deploy,"Plan the Deploy phase for the workforce intelligence programme. Scope: Certification of reports, enablement, retirement notices and go or no-go. Exit gate: Go or no-go by the owners. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-12,SAP Activate,Run,"Plan the Run phase for the workforce intelligence programme. Scope: Quality, access review, release impact, decision log and retirement. Exit gate: Review after every cycle. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-13,Template,Design area specification,"Write a one-page design specification for the design area I name: owner, objects, data fields, effective dating, rules, workflow, permissions, handoffs and fallback.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-14,Template,Decision record,"Write an architecture decision record for the choice I describe, with two alternatives, consequences and what would make us revisit it.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-15,Template,Test design,"From the requirement I paste, write positive and negative test steps. Do not write expected results until I have written mine.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-16,Template,Incident review,"Take the incident notes I paste and produce a timeline, the missing evidence and the control that should have caught it. Do not assign blame.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-17,Agent instruction,Metric conflict lister,"Act as the Metric conflict lister (L2 Recommend). When: A measure is added or changed. You may: List reports using different formulas for one name. You must never: Choose or change a definition. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-18,Agent evaluation,Metric conflict lister,"Design an evaluation for the Metric conflict lister. Method: Seeded conflicts are all listed. Key risk: a hidden calculation is missed. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-19,Agent instruction,Data quality watcher,"Act as the Data quality watcher (L2 Recommend). When: After each refresh. You may: List gaps, duplicates and stale records by owner. You must never: Correct or delete source data. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-20,Agent evaluation,Data quality watcher,"Design an evaluation for the Data quality watcher. Method: Seeded defects are found. Key risk: a silent exclusion looks clean. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-21,Agent instruction,Definition answerer,"Act as the Definition answerer (L1 Assist). When: A user asks what a figure means. You may: Answer from the approved dictionary with the version. You must never: Invent a definition or interpret law. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-22,Agent evaluation,Definition answerer,"Design an evaluation for the Definition answerer. Method: Answers checked against the dictionary. Key risk: a retired version is quoted. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-23,Agent instruction,Story draft assistant,"Act as the Story draft assistant (L1 Assist). When: A report request is approved. You may: Draft a layout using approved measures only. You must never: Publish, share or widen access. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-24,Agent evaluation,Story draft assistant,"Design an evaluation for the Story draft assistant. Method: Reviewer rejection rate. Key risk: an unapproved field slips in. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-25,Agent instruction,Small-cohort checker,"Act as the Small-cohort checker (L2 Recommend). When: Before a view or export is shared. You may: Flag cells and filter paths that may identify a person. You must never: Release the view or change a threshold. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-26,Agent evaluation,Small-cohort checker,"Design an evaluation for the Small-cohort checker. Method: Seeded small cohorts and differences are found. Key risk: a differencing path is missed. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-27,Agent instruction,Refresh reconciliation watcher,"Act as the Refresh reconciliation watcher (L2 Recommend). When: At each load. You may: Compare source, loaded and rejected counts. You must never: Rerun or overwrite a load. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-28,Agent evaluation,Refresh reconciliation watcher,"Design an evaluation for the Refresh reconciliation watcher. Method: Seeded partial loads are flagged. Key risk: totals match while records differ. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-29,Agent instruction,Report access reviewer,"Act as the Report access reviewer (L2 Recommend). When: Before go-live and quarterly. You may: Highlight broad roles, stale shares and schedules. You must never: Grant or remove access. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-30,Agent evaluation,Report access reviewer,"Design an evaluation for the Report access reviewer. Method: Seeded excess access is found. Key risk: a proxy route is missed. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-31,Agent instruction,Scenario assumption lister,"Act as the Scenario assumption lister (L1 Assist). When: A planning scenario is drafted. You may: List assumptions, sources and missing inputs. You must never: State a staffing requirement as fact. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-32,Agent evaluation,Scenario assumption lister,"Design an evaluation for the Scenario assumption lister. Method: Reviewers find no unlisted assumption. Key risk: an inherited assumption stays hidden. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-33,Agent instruction,Dashboard summary drafter,"Act as the Dashboard summary drafter (L1 Assist). When: A period closes. You may: Draft a summary that cites each figure and date. You must never: Name individuals or claim a cause. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-34,Agent evaluation,Dashboard summary drafter,"Design an evaluation for the Dashboard summary drafter. Method: Every sentence traces to a figure. Key risk: correlation written as cause. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-35,Agent instruction,Legacy report classifier,"Act as the Legacy report classifier (L2 Recommend). When: During migration. You may: List usage, owner and overlap for old reports. You must never: Delete or retire a report. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-36,Agent evaluation,Legacy report classifier,"Design an evaluation for the Legacy report classifier. Method: Sample checked by owners. Key risk: a rare year-end report looks unused. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-37,Agent instruction,Test case drafter,"Act as the Test case drafter (L1 Assist). When: A requirement changes. You may: Draft test steps linked to the requirement. You must never: Record results or sign off. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-38,Agent evaluation,Test case drafter,"Design an evaluation for the Test case drafter. Method: Coverage and reviewer rejection rate. Key risk: only totals are tested, not access. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-39,Agent instruction,Release and retirement reader,"Act as the Release and retirement reader (L1 Assist). When: A release note appears. You may: Summarise items that may affect reports, with links. You must never: State that a change is applied or licensed. Show your evidence and say when you are unsure.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-40,Agent evaluation,Release and retirement reader,"Design an evaluation for the Release and retirement reader. Method: Checked against the source. Key risk: an item is summarised wrongly. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-41,Talent,Role map,"Map the workforce intelligence roles in this case to the skills they need and the evidence that shows each skill.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-42,Talent,Interview practice,"Interview me for the workforce intelligence role I name, one question at a time, using this case. Give feedback after each answer.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-43,Talent,Study plan,"Build a study plan from my current level to the next, using only resources I can verify.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OGU-WI-44,Talent,Portfolio evidence,"Help me turn work I did on this case into portfolio evidence without overstating what was synthetic.
+
+Context: OmniGrid Utilities Workforce Intelligence (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+NOTE,SAP dates,"As checked on 4 December 2026: SAP changes reporting tools, product names, People Intelligence content, licensing, release dates, deprecations and exams. Confirm the latest SAP release information, your subscription and your own tenant before you design or run workforce reporting and analytics. https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting https://help.sap.com/docs/successfactors-release-information/8e0d540f96474717bbf18df51e54e522/b9839adca542415a9c33879dd7647098.html https://learning.sap.com/courses/sap-successfactors-platform-reporting-project-team-orientation/describing-sap-successfactors-people-analytics-reporting https://learning.sap.com/courses/sap-successfactors-platform-reporting-administration"

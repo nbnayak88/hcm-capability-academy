@@ -1,0 +1,134 @@
+﻿Prompt ID,Category,Title,Prompt,Human check
+PRM-OW-PG-01,Lifecycle stage,Define and own,"You are a Performance & Goals application architect. For the stage 'Define and own', review the design area I name from the OmniWorks Industrial Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-02,Lifecycle stage,Design the structure,"You are a Performance & Goals application architect. For the stage 'Design the structure', review the design area I name from the OmniWorks Industrial Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-03,Lifecycle stage,Configure,"You are a Performance & Goals application architect. For the stage 'Configure', review the design area I name from the OmniWorks Industrial Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-04,Lifecycle stage,Protect,"You are a Performance & Goals application architect. For the stage 'Protect', review the design area I name from the OmniWorks Industrial Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-05,Lifecycle stage,Prove,"You are a Performance & Goals application architect. For the stage 'Prove', review the design area I name from the OmniWorks Industrial Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-06,Lifecycle stage,Operate,"You are a Performance & Goals application architect. For the stage 'Operate', review the design area I name from the OmniWorks Industrial Systems catalogue. List what must be decided, the evidence needed, the failure cases and the owner of each. Ask me which design area first.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-07,SAP Activate,Discover,"Plan the Discover phase for the sustainable performance programme. Scope: Incident facts, current forms and ratings, populations, principles and baselines. Exit gate: Sponsor accepts scope and owners. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-08,SAP Activate,Prepare,"Plan the Prepare phase for the sustainable performance programme. Scope: Governance, design authority, tenants, data protection, change plan and test data. Exit gate: Environments and access ready. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-09,SAP Activate,Explore,"Plan the Explore phase for the sustainable performance programme. Scope: Fit-to-standard, goal architecture, forms, route maps, calibration, appeal and permissions. Exit gate: Design baseline signed. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-10,SAP Activate,Realize,"Plan the Realize phase for the sustainable performance programme. Scope: Goal plans, forms, calibration, permissions, handoffs, history loads and tests. Exit gate: Exit criteria and security review met. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-11,SAP Activate,Deploy,"Plan the Deploy phase for the sustainable performance programme. Scope: Pilot cycle readiness, manager enablement, fallback, go or no-go. Exit gate: Go or no-go by the owners. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-12,SAP Activate,Run,"Plan the Run phase for the sustainable performance programme. Scope: Cycle operations, fairness review, release impact and access review. Exit gate: Review after every cycle. Produce tasks, owners, risks and the evidence that shows the gate is met.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-13,Template,Design area specification,"Write a one-page design specification for the design area I name: owner, objects, data fields, effective dating, rules, workflow, permissions, handoffs and fallback.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-14,Template,Decision record,"Write an architecture decision record for the choice I describe, with two alternatives, consequences and what would make us revisit it.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-15,Template,Test design,"From the requirement I paste, write positive and negative test steps. Do not write expected results until I have written mine.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-16,Template,Incident review,"Take the incident notes I paste and produce a timeline, the missing evidence and the control that should have caught it. Do not assign blame.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-17,Agent instruction,Goal quality checker,"Act as the Goal quality checker (L2 Recommend). When: A goal is drafted or changed. You may: Point out missing measure, source, period or alignment. You must never: Change, approve or score a goal. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-18,Agent evaluation,Goal quality checker,"Design an evaluation for the Goal quality checker. Method: Seeded weak goals are all flagged. Key risk: a good goal is flagged and trust is lost. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-19,Agent instruction,Role variant advisor,"Act as the Role variant advisor (L1 Assist). When: A population asks for its own plan or form. You may: Compare with the common model and suggest a class with reasons. You must never: Approve a variant. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-20,Agent evaluation,Role variant advisor,"Design an evaluation for the Role variant advisor. Method: Agreement with the design authority. Key risk: a real difference in work is dismissed. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-21,Agent instruction,Check-in preparation guide,"Act as the Check-in preparation guide (L1 Assist). When: A check-in is coming. You may: Summarise agreed goals, open actions and permitted notes with links. You must never: Rate the person or send feedback. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-22,Agent evaluation,Check-in preparation guide,"Design an evaluation for the Check-in preparation guide. Method: Manager and employee find the sources correct. Key risk: private notes are surfaced to the wrong reader. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-23,Agent instruction,Review draft assistant,"Act as the Review draft assistant (L1 Assist). When: A manager starts a review. You may: Draft text from permitted evidence, citing each source and gap. You must never: Invent facts, set a rating or submit the form. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-24,Agent evaluation,Review draft assistant,"Design an evaluation for the Review draft assistant. Method: Unsupported statements in sampled drafts, target zero. Key risk: a fluent invented claim reaches the record. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-25,Agent instruction,Evidence status watcher,"Act as the Evidence status watcher (L2 Recommend). When: A review refers to an operating record. You may: Show whether the record is validated, disputed or missing. You must never: Decide a breach or edit a source record. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-26,Agent evaluation,Evidence status watcher,"Design an evaluation for the Evidence status watcher. Method: Seeded disputed records are all shown. Key risk: disputed reads as proven. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-27,Agent instruction,Calibration preparation assistant,"Act as the Calibration preparation assistant (L2 Recommend). When: A calibration session is scheduled. You may: List differences and cases that need an evidence discussion. You must never: Propose a distribution or change a rating. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-28,Agent evaluation,Calibration preparation assistant,"Design an evaluation for the Calibration preparation assistant. Method: Panel finds the list relevant and complete. Key risk: the list anchors the panel's judgement. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-29,Agent instruction,Fairness signal explainer,"Act as the Fairness signal explainer (L1 Assist). When: Calibrated results are ready for review. You may: Describe differences with sample sizes and limits. You must never: Conclude bias or adjust results. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-30,Agent evaluation,Fairness signal explainer,"Design an evaluation for the Fairness signal explainer. Method: Statistics checked by a person. Key risk: a small group is exposed or over-read. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-31,Agent instruction,Cycle progress watcher,"Act as the Cycle progress watcher (L2 Recommend). When: Daily during an open cycle. You may: List stalled forms, missing reviewers and approaching dates. You must never: Move, complete or delete a form. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-32,Agent evaluation,Cycle progress watcher,"Design an evaluation for the Cycle progress watcher. Method: Seeded stalls are all listed. Key risk: speed is pushed over quality. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-33,Agent instruction,Permission review assistant,"Act as the Permission review assistant (L2 Recommend). When: Before launch and after calibration. You may: Highlight unusual, unused or conflicting access. You must never: Add or remove any permission. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-34,Agent evaluation,Permission review assistant,"Design an evaluation for the Permission review assistant. Method: Seeded conflicts are flagged. Key risk: a risky role looks normal. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-35,Agent instruction,Development action suggester,"Act as the Development action suggester (L1 Assist). When: A review discussion records a gap. You may: Offer learning and practice options with links. You must never: Assign learning or promise a rating or promotion. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-36,Agent evaluation,Development action suggester,"Design an evaluation for the Development action suggester. Method: Options are relevant and current. Key risk: generic courses replace real coaching. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-37,Agent instruction,Test case drafter,"Act as the Test case drafter (L1 Assist). When: A requirement or template changes. You may: Draft test steps linked to the requirement. You must never: Record results or sign off. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-38,Agent evaluation,Test case drafter,"Design an evaluation for the Test case drafter. Method: Coverage and reviewer rejection rate. Key risk: only happy paths are drafted. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-39,Agent instruction,Release note impact reader,"Act as the Release note impact reader (L1 Assist). When: A new SAP release note appears. You may: Summarise items that may touch the design, with links. You must never: State that a feature is enabled or safe. Show your evidence and say when you are unsure.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-40,Agent evaluation,Release note impact reader,"Design an evaluation for the Release note impact reader. Method: Checked against the source notes. Key risk: an item is summarised wrongly. Give test cases, pass criteria for a human to approve and when to switch the agent off.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-41,Talent,Role map,"Map the Performance & Goals roles in this case to the skills they need and the evidence that shows each skill.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-42,Talent,Interview practice,"Interview me for the Performance & Goals role I name, one question at a time, using this case. Give feedback after each answer.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-43,Talent,Study plan,"Build a study plan from my current level to the next, using only resources I can verify.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+PRM-OW-PG-44,Talent,Portfolio evidence,"Help me turn work I did on this case into portfolio evidence without overstating what was synthetic.
+
+Context: OmniWorks Industrial Systems Fair Performance (fictional). Use only the material I give you and label anything else as an assumption. Use synthetic data. Do not include personal or medical data.",A named person verifies the output against current SAP documentation before it is used.
+NOTE,SAP dates,"According to SAP, as checked on 4 December 2026: the legacy experience of Performance Management forms is scheduled for deletion on 21 May 2027, and legacy Goal Management on 12 November 2027. SAP says future dates are subject to change, so check its latest notices. https://learning.sap.com/courses/sap-successfactors-performance-and-goals/reviewing-sap-successfactors-performance-and-goals-enhancements-in-the-2h-2023-release_b40fd1d6-5dd6-4ff4-854b-9e5fb5cb8ce8-1 https://help.sap.com/docs/SAP_SUCCESSFACTORS_RELEASE_INFORMATION/8e0d540f96474717bbf18df51e54e522/b0c06f54ba03491e8d09e6cedefff757.html"

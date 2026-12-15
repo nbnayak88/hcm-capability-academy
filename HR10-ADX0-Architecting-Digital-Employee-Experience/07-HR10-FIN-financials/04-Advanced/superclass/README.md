@@ -1,0 +1,24 @@
+# Architecting Digital Employee Experience — Financials Sector — SuperClass
+
+**Pathway ID:** `PATH-HR10-FIN-Advanced-SuperClass`  
+**Catalog Index:** 4232  
+**Unit ID:** HR10-FIN  
+**Academy:** Human Resources Academy (HR)  
+**Series:** HR10  
+**GICS Sector:** Financials (FIN)  
+**Curriculum Tier:** Advanced (Level 4)  
+**Learning Format:** SuperClass  
+**Duration:** 1-2 days  
+**Township Occupancy:** Available
+
+## Learning objective
+Orchestrate experience-data governance, consent and action-follow-through across HR and managers, including where agents and automation should and should not act. Applied via SuperClass mode for Financials.
+
+## Student output
+Holistic executive capability immersion for employee experience
+
+## Architecture-first learning principle
+Teach sector and domain architecture through business outcomes, capabilities, value streams, information, governance, integration, and evidence. Product and vendor technologies are optional implementation examples. Reference applicable TOGAF, BIZBOK, BABOK, DAMA-DMBOK, APQC, GICS and other international frameworks.
+
+## Publication note
+This is a HUB catalog record, **not proof that a course is live or purchasable**. Township occupancy is not publication status. Allocated member names are intentionally excluded from the public repository for privacy.
