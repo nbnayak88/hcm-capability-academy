@@ -248,14 +248,17 @@ s_biz = ("<h3>The Decision</h3><p>Approve a skills-first talent layer for OmniGr
 s_case = ('<div class="lab"><h2>Business Case Study</h2><p>The fictional source case this pack builds on: OmniGrid Utilities and its learning and mobility design.</p>'
           '<a class="btn" href="../omnigrid-learning-mobility/index.html">OmniGrid Learning And Mobility Case</a> '
           '<a class="btn" href="../../../../learning-mobility-sectors/index.html">All Sector Case Packs</a></div>')
-s_del = (f"<p>{len(REQS)} requirements, {len(STORIES)} stories, {len(TESTS)} test scripts ({len(REQS)} plus 6 cross-cutting), {len(UCS)} AI use cases, {len(PROMPTS)} prompts and {len(SKILLS)} skills. Deck, document and talent architecture are not built yet; ask for them when needed.</p>"
-         '<p><a class="btn" href="omnigrid-ti-delivery-workbook.xlsx" download>Workbook (Excel)</a> <a class="btn" href="delivery/user-stories.csv" download>Stories CSV</a> '
+s_del = (f"<p>{len(REQS)} requirements, {len(STORIES)} stories, {len(TESTS)} test scripts ({len(REQS)} plus 6 cross-cutting), {len(UCS)} AI use cases, {len(PROMPTS)} prompts and {len(SKILLS)} skills. The deck, solution blueprint, talent architecture and certifications are built; see the cards under Online Resources.</p>"
+         '<p><a class="btn" href="omnigrid-ti-delivery-workbook.xlsx" download>Workbook (Excel)</a> <a class="btn" href="workbook/index.html">Workbook Viewer</a> <a class="btn" href="delivery/user-stories.csv" download>Stories CSV</a> '
          '<a class="btn" href="delivery/test-scripts.csv" download>Tests CSV</a> <a class="btn" href="delivery/ai-use-cases.csv" download>Use Cases CSV</a></p>'
          "<h3>AI Use Cases</h3>" + table(["ID", "Name", "Autonomy", "Owner", "Never does"], [[u["id"], u["name"], u["autonomy"], u["owner_name"], u["never"]] for u in UCS], 760)
          + "<h3>SAP Activate Plan</h3>" + table(["Phase", "Deliverables", "Quality gate"], ACTIVATE, 560)
          + "<h3>RAID</h3>" + table(["ID", "Type", "Item", "Rating", "Response"], RAID, 700))
 s_res = ('<div class="cards">'
          '<div class="card"><span class="k">Excel</span><b>Delivery Workbook</b><small>Personas, requirements, stories, tests, use cases, prompts, fit-gap, plan, RAID, traceability.</small><a class="go" href="omnigrid-ti-delivery-workbook.xlsx" download>Download →</a></div>'
+         '<div class="card"><span class="k">Deck</span><b>Case Deck</b><small>60 slides, five topics, five case questions, speaker notes.</small><a class="go" href="deck/index.html">Open →</a></div>'
+         '<div class="card"><span class="k">Word</span><b>Solution Blueprint</b><small>Read online or download the .docx.</small><a class="go" href="doc/index.html">Open →</a></div>'
+         '<div class="card"><span class="k">Viewer</span><b>Workbook Viewer</b><small>Every sheet, searchable, with CSV download.</small><a class="go" href="workbook/index.html">Open →</a></div>'
          '<div class="card"><span class="k">AI</span><b>AI Prompt Library</b><small>60 prompts for 12 use cases.</small><a class="go" href="ai-codex/index.html">Open →</a></div>'
          '<div class="card"><span class="k">AI</span><b>AI Skill Library</b><small>16 skills in one zip.</small><a class="go" href="ai-skills/index.html">Open →</a></div>'
          '<div class="card"><span class="k">Table</span><b>Requirements Table</b><small>Filter by track, area, persona and priority.</small><a class="go" href="requirements/index.html">Open →</a></div></div>')
@@ -265,9 +268,9 @@ MARK = [("Enterprise Context And Personas", "Aware", "Aware", "Practise", "Lead"
         ("Fit-Gap And Decisions", "Aware", "Practise", "Lead", "Lead"), ("500 Requirements", "Practise", "Lead", "Lead", "Aware"),
         ("Business Case", "Aware", "Aware", "Practise", "Lead"), ("Delivery Pack", "Practise", "Lead", "Practise", "Aware")]
 s_levels = lv_top + "<h3>Which Sections Matter At Your Level</h3>" + table(["Case section", "Foundation", "Essentials", "Advanced", "Ultimate"], MARK, 520) + "<p>The marks are a suggested study guide.</p>"
-s_next = ("<p>Job roles, certifications and talent architecture for this case are not built yet. Until they are, use the roles and certifications of the reference case:</p>"
-          '<div class="cards"><div class="card"><span class="k">Scale</span><b>Job Roles</b><small>Roles, skills and career paths (reference case)</small><a class="go" href="../omnigrid-learning-mobility/job-roles/index.html">Job roles →</a></div>'
-          '<div class="card"><span class="k">Prove</span><b>Certifications</b><small>SAP certifications and exam preparation (reference case)</small><a class="go" href="../omnigrid-learning-mobility/certifications/index.html">Certifications →</a></div></div>')
+s_next = ("<p>Talent architecture for this case (job families, skills, utility skills taxonomy, certificate library) and the SAP training and certification pointers.</p>"
+          '<div class="cards"><div class="card"><span class="k">Scale</span><b>Job Roles</b><small>Jobs, skills, utility skills and career paths.</small><a class="go" href="job-roles/index.html">Job roles →</a></div>'
+          '<div class="card"><span class="k">Prove</span><b>Certifications</b><small>SAP training and certification, plus the OmniGrid credential library.</small><a class="go" href="certifications/index.html">Certifications →</a></div></div>')
 s_lime = re.search(r'<details class="s" id="lime12"[\s\S]*?</details>', src).group(0)
 s_lime_body = s_lime[s_lime.index("</summary>") + 10:-10].replace("SAP SuccessFactors Learning &amp; Opportunity Marketplace", "SAP SuccessFactors Talent Intelligence Hub, Growth Portfolio, Dynamic Teams and Opportunity Marketplace")
 s_src = (f"<p>Public SAP pages checked on {CASE['checked']}. SAP changes features and releases; confirm in the latest release notes and your own tenant.</p><ul>"
@@ -283,12 +286,12 @@ SUBS = {"context": "The fictional enterprise, its starting point and its people.
         "fitgap": "12 needs against standard SAP, 8 decision records.", "requirements": "500 requirements across every design area.",
         "business": "The decision, value drivers, cost and risk.", "casestudy": "The source case this pack builds on.",
         "delivery": "Stories, tests, AI use cases, Activate plan, RAID.", "resources": "Excel, AI libraries and the requirements table.",
-        "lime12": "Utilities sector, HR domain, application stream.", "levels": "Foundation to Ultimate.", "next": "What exists and what is not built yet.", "sources": "Public SAP pages this was checked against."}
+        "lime12": "Utilities sector, HR domain, application stream.", "levels": "Foundation to Ultimate.", "next": "Talent architecture and certifications.", "sources": "Public SAP pages this was checked against."}
 cards = "".join(f'<a class="card" href="#{sid}"><span class="k"><span class="sla-cn">{num(i)}.</span> {E(t.split(":")[0].split(" ·")[0])}</span><b>{E(t)}</b><small>{E(SUBS[sid])}</small><span class="go">Explore →</span></a>' for i, (sid, t, b, o) in enumerate(SECS, 1))
 ctas = "".join(f'<a class="btn" href="#{sid}"><span class="sla-cn">{num(i)}.</span> {E(t.split(":")[0].split(" ·")[0])}</a>' for i, (sid, t, b, o) in enumerate(SECS, 1))
 tags = "".join(f"<span>{E(x)}</span>" for x in ["38,000 employees (fictional)", "17 countries", f"{len(AREAS)} design areas", f"{len(REQS)} requirements", "16 personas plus 4 AI-driven", "SAP SuccessFactors Talent Intelligence Hub, Growth Portfolio, Dynamic Teams and Opportunity Marketplace"])
-nav_start = src.index('<nav aria-label="BootCamp pages">'); nav_end = src.index("</nav>", nav_start) + 6
-nav = src[nav_start:nav_end].replace('href="job-roles/index.html"','href="../omnigrid-learning-mobility/job-roles/index.html"').replace('href="certifications/index.html"','href="../omnigrid-learning-mobility/certifications/index.html"')
+import ti_shared as TS
+nav = TS.nav_html(0, "index.html")
 head = src[:src.index("<main>")].replace("<title>OmniGrid Utilities Ltd. | SuccessLabs Academy</title>", f"<title>{E(CASE['title'])} | SuccessLabs Academy</title>")
 tail = src[src.rindex("</main>"):]
 sap_aside = (f'<aside class="sap"><b>SAP dates.</b> As checked on {CASE["checked"]}: SAP changes features, release dates and names. Confirm the latest SAP release notes and your own tenant before you design. '
@@ -318,7 +321,6 @@ subpage(os.path.join(OUT, "ai-codex", "index.html"), "AI Prompt Library", "AI Pr
 kbody = ('<section><p>16 skills: 12 for the use cases and 4 utility skills. <a class="btn" href="omnigrid-ti-ai-skill-library.zip" download>Download Zip</a></p>'
          + table(["Skill", "Use when"], [[n, d] for n, d, _ in SKILLS], 640) + "</section>")
 subpage(os.path.join(OUT, "ai-skills", "index.html"), "AI Skill Library", "AI Skill Library", kbody)
-wk = os.path.join(OUT, "workbook"); open(os.path.join(wk, "index.html"), "w", encoding="utf-8").write("") ; os.remove(os.path.join(wk, "index.html")); os.rmdir(wk)
 
 # ---------- hub: add to Bonus Case Study ----------
 hub = open(HUB, encoding="utf-8").read()
