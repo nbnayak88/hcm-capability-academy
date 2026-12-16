@@ -1,0 +1,178 @@
+{
+ "series": "HR06-OGT",
+ "case": {
+  "code": "OGT",
+  "stream": "HR06",
+  "sector": "Utilities",
+  "company": "OmniGrid Utilities Ltd.",
+  "slug": "omnigrid-talent-intelligence",
+  "title": "OmniGrid Utilities Ltd. | Talent Intelligence Hub, Growth Portfolio, Dynamic Teams and Opportunity Marketplace",
+  "sub": "BootCamp | HR06 | Architecting Continuous Learning & Mobility | SAP SuccessFactors Talent Intelligence Hub, Growth Portfolio, Dynamic Teams and Opportunity Marketplace",
+  "checked": "17 December 2026"
+ },
+ "products": [
+  "SAP SuccessFactors Talent Intelligence Hub",
+  "SAP SuccessFactors Growth Portfolio",
+  "SAP SuccessFactors Dynamic Teams",
+  "SAP SuccessFactors Opportunity Marketplace",
+  "SAP SuccessFactors Learning",
+  "SAP SuccessFactors Employee Central"
+ ],
+ "tracks": {
+  "A": "Talent Intelligence Hub",
+  "B": "Growth Portfolio",
+  "C": "Dynamic Teams",
+  "D": "Opportunity Marketplace",
+  "X": "Platform, Privacy And Value"
+ },
+ "areas": [
+  {
+   "id": "AR01",
+   "track": "A",
+   "name": "Skills-first strategy and governance"
+  },
+  {
+   "id": "AR02",
+   "track": "A",
+   "name": "Skills library and ontology"
+  },
+  {
+   "id": "AR03",
+   "track": "A",
+   "name": "Competency library migration"
+  },
+  {
+   "id": "AR04",
+   "track": "A",
+   "name": "Attribute types, tags and behaviours"
+  },
+  {
+   "id": "AR05",
+   "track": "A",
+   "name": "Proficiency, rating scales and rating history"
+  },
+  {
+   "id": "AR06",
+   "track": "A",
+   "name": "Certificates, licences and statutory credentials"
+  },
+  {
+   "id": "AR07",
+   "track": "A",
+   "name": "Skills data sources, inference and quality"
+  },
+  {
+   "id": "AR08",
+   "track": "B",
+   "name": "Growth portfolio design and purpose"
+  },
+  {
+   "id": "AR09",
+   "track": "B",
+   "name": "Skills, strengths, work styles and aspirations"
+  },
+  {
+   "id": "AR10",
+   "track": "B",
+   "name": "Experience and evidence capture"
+  },
+  {
+   "id": "AR11",
+   "track": "B",
+   "name": "Growth recommendations"
+  },
+  {
+   "id": "AR12",
+   "track": "B",
+   "name": "Manager and talent partner visibility"
+  },
+  {
+   "id": "AR13",
+   "track": "B",
+   "name": "Frontline access, language and inclusion"
+  },
+  {
+   "id": "AR14",
+   "track": "C",
+   "name": "Team demand and purpose"
+  },
+  {
+   "id": "AR15",
+   "track": "C",
+   "name": "Skill-based team composition"
+  },
+  {
+   "id": "AR16",
+   "track": "C",
+   "name": "Availability, rotas and fatigue limits"
+  },
+  {
+   "id": "AR17",
+   "track": "C",
+   "name": "Safety authorisation and agreements in staffing"
+  },
+  {
+   "id": "AR18",
+   "track": "C",
+   "name": "Team goals, OKRs and tracking"
+  },
+  {
+   "id": "AR19",
+   "track": "C",
+   "name": "Team closure, release and lessons"
+  },
+  {
+   "id": "AR20",
+   "track": "D",
+   "name": "Opportunity types and posting governance"
+  },
+  {
+   "id": "AR21",
+   "track": "D",
+   "name": "Matching, recommendations and explanations"
+  },
+  {
+   "id": "AR22",
+   "track": "D",
+   "name": "Application, selection and release"
+  },
+  {
+   "id": "AR23",
+   "track": "D",
+   "name": "Fairness, bias and inclusion"
+  },
+  {
+   "id": "AR24",
+   "track": "X",
+   "name": "Permissions, privacy, retention and audit"
+  },
+  {
+   "id": "AR25",
+   "track": "X",
+   "name": "Integration, release, adoption and value"
+  }
+ ],
+ "counts": {
+  "personas": 16,
+  "agents": 4,
+  "requirements": 500,
+  "stories": 500,
+  "tests": 506,
+  "use_cases": 12,
+  "prompts": 60,
+  "skills": 16
+ },
+ "id_patterns": {
+  "requirement": "OGT-TI-NNN",
+  "story": "US-OGT-TI-NNN",
+  "test": "TC-OGT-NNN",
+  "use_case": "AIU-OGT-NN",
+  "prompt": "PR-OGT-NNN"
+ },
+ "priority": {
+  "Must": 259,
+  "Should": 241
+ },
+ "label": "Illustrative",
+ "pilot_sector": "Utilities"
+}
