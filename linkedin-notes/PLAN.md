@@ -51,10 +51,10 @@ Title banner, eight numbered boxes in two columns, key terms table, one practica
 
 | Wk | Monday | Note |
 |---|---|---|
-| 1 | 2027-01-04 | HR01 Origin Story: The incident that started it: one story, one Decision Card |
+| 1 | 2027-01-04 | HR01 Origin Story: The Ledger Becomes a Promise |
 | 2 | 2027-01-11 | HR02 Origin Story: The incident that started it: one story, one Decision Card |
-| 3 | 2027-01-18 | HR03 Origin Story: The incident that started it: one story, one Decision Card |
-| 4 | 2027-01-25 | HR04 Origin Story: The incident that started it: one story, one Decision Card |
+| 3 | 2027-01-18 | HR03 Origin Story: When High Output Is Not High Performance |
+| 4 | 2027-01-25 | HR04 Origin Story: The Successor on the Slide Can't Run the Plant |
 | 5 | 2027-02-01 | HR05 Origin Story: The incident that started it: one story, one Decision Card |
 | 6 | 2027-02-08 | HR06 Origin Story: The incident that started it: one story, one Decision Card |
 | 7 | 2027-02-15 | HR07 Origin Story: The incident that started it: one story, one Decision Card |
